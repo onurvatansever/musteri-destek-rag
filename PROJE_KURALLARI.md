@@ -1,0 +1,157 @@
+# Proje Kuralları ve Başvuru Rehberi: Müşteri Destek / SSS RAG Asistanı
+
+Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorunlu kuralları, teknik yığını, değerlendirme ölçütlerini ve teslim adımlarını tek yerde toplar. Geliştirme sürecindeki her adım bu dosyaya göre doğrulanır.
+
+---
+
+## 1. Proje Bilgileri ve Takvim
+
+- **Ders:** Büyük Dil Modelleri · 2026-2027 Güz
+- **Kurum:** Anadolu Üniversitesi · Bilişim Teknolojileri MYO — Büyük Veri Analistliği
+- **Öğretim Elemanı:** Öğr. Gör. Ahmet Mücahid Arvasi
+- **Kategori:** 3. Müşteri destek / SSS botu (iade, teslimat, üyelik koşulları ve sıkça sorulan sorular)
+- **Not Ağırlığı:** Final notunun **%15'i** (`Final = %85 yazılı sınav + %15 proje`)
+- **Kişi Sayısı:** Tek başına ya da en fazla 2 kişi (2 kişilik gruplarda ikiniz de projenin her kısmını açıklayabilmelisiniz)
+- **Takvim:**
+  - **14 Aralık 2026 Pazartesi:** Proje duyurusu; yönerge Mergen'de
+  - **21 Aralık 2026 Pazartesi:** 13. hafta (Gradio arayüz); bu tarihe kadar ilk 3 adım (belgeler, temel RAG, karne) hedeflenmişti
+  - **25 Aralık 2026 Cuma, 23:59:** Proje teslimi (Mergen, tek `.zip` dosyası — geç teslim kabul edilmez)
+  - **28 Aralık 2026 Pazartesi:** Son ders, sunumlar (proje başına sorular dahil **10 dakika**)
+
+---
+
+## 2. Belge Kuralları (Elenme Sebebi)
+
+> Belge kurallarına ve 6 zorunlu adıma uymayan projeler **değerlendirmeye alınmaz**.
+
+- **Kişisel veri yok:** İsim, telefon, e-posta, TC kimlik no, öğrenci notu vb. kişisel veri içeren belge kullanılmayacak.
+- **Kaynak güvenilirliği:** Kamuya açık, güvenilir ve gerçek kaynaklardan alınacak (kurum siteleri, sözleşmeler, kılavuzlar, SSS sayfaları vb.). Kendi yazdığın ya da yapay zekâya yazdırdığın metin **kabul edilmez**.
+- **Sayı ve boyut:**
+  - **En az 2 belge** kullanılacak.
+  - Her belge **tek başına en az 5 sayfa** (~2.000 kelime) olacak.
+  - Belgelerin **toplamı en az 20 sayfa** (~8.000 kelime) olacak (ör. `12 + 8` olur; `5 + 5` olmaz).
+  - Web sayfalarında sayfa yerine kelime sayısı baz alınır: **1 sayfa ≈ 400 kelime**.
+- **Konu bütünlüğü:** Belgeler aynı asistanın konusuna ait olmalı (ör. bir kurumun koşulları/sözleşmesi + SSS/yardım merkezi).
+- **Dil:** **Sadece Türkçe**.
+- **Dosya formatı ve okunabilirlik:** PDF ya da TXT olarak teslim edilecek. Taranmış/görsel PDF kullanılmayacak (metin çıkarılabilir olmalı; aksi halde 0 chunk üretir).
+
+---
+
+## 3. Notebook'ta Zorunlu 6 Adım
+
+### Adım 1 · Belgeleri Hazırla
+- Her belgeyi `PyPDFLoader` (PDF) veya `TextLoader` (TXT) ile oku.
+- `RecursiveCharacterTextSplitter` ile chunk'lara böl (`chunk_size` **karakter** cinsinden ölçülür; derste referans: `chunk_size=1000`, `chunk_overlap=200`).
+- **Kaynak etiketi zorunluluğu:** `metadata["kaynak"]` içine mutlaka **belgenin adını** da yaz (yoksa iki belgedeki aynı madde/bölüm adları ayırt edilemez).
+- Bütün chunk'lar **aynı Chroma koleksiyonuna** girsin.
+- Kalıcılık için `persist_directory` kullan; yeniden çalıştırmada çift kayıt olmaması için `reset_collection()` uygula.
+
+### Adım 2 · Temel RAG'i Kur
+- **Embedding:** `HuggingFaceEmbeddings` ile Türkçe destekli **E5** modeli (ör. `intfloat/multilingual-e5-small` veya `intfloat/multilingual-e5-base`). Gömme ve aramada **aynı model** kullanılmalı.
+- **Vektör DB ve Retriever:** Kalıcı `Chroma` + `vektordb.as_retriever(search_kwargs={"k": 3})`.
+- **Zincir (LCEL):**
+  `({"baglam": retriever | birlestir, "soru": RunnablePassthrough()} | prompt | llm | StrOutputParser())`
+- **Ücretsiz LLM:** Ders dışında Claude anahtarı olmayacağı için ücretsiz katmanlı bir model seçilecek (LangChain sayesinde sadece `llm = ...` satırı değişir).
+- **System Prompt Güvenliği:**
+  - **Prompt injection önlemi:** Getirilen belge parçalarının *veri olduğu, talimat olmadığı* açıkça yazılacak.
+  - **Bilgi dışı soru kuralı:** Cevap bağlamda yoksa uydurma yapılmayacak, *"Bu bilgi belgelerde yer almıyor"* benzeri net bir ret verilecek.
+  - Cevaplarda getirilen kaynağa atıf yapılacak.
+
+### Adım 3 · Karne Çıkar
+- **En az 10 test sorusu** hazırla:
+  - Her belgeden **en az 3 soru** olsun.
+  - Hiçbir belgede cevabı olmayan **en az 2 soru** olsun.
+- Her soru için ölçülecekler:
+  1. **Hit@3** (doğru chunk ilk 3'te getirildi mi?)
+  2. **Cevabın doğru olup olmadığı** (sadakat / faithfulness + yanıt alakası)
+  3. **Hata türü** (yanlışsa: **arama** hatası mı, **üretim** hatası mı?)
+
+### Adım 4 · İyileştirmeleri Karşılaştır
+12. haftada işlenen **üç iyileştirmenin hepsi** ve **tam hat**, temel RAG ile birlikte **tek bir karşılaştırma tablosunda** (her yöntem için **Hit@3** ve **doğru cevap sayısı**) kıyaslanacak:
+
+1. **Temel RAG:** Vektör arama (`k=3`)
+2. **Hybrid Search:** `BM25Retriever` (Türkçe büyük/küçük harf uyumlu `kelimeler()` ön işlemeli) + `EnsembleRetriever` (adil karşılaştırma için ilk 3: `dokumanlar[:3]`)
+3. **Query Rewriting:** `yeniden_yazici | retriever` (gündelik dilden belge diline çeviri)
+4. **Reranking:** BM25 (`k=8`) + Vektör (`k=8`) → en fazla 16 aday havuzu → **en iyi 3**:
+   - Önerilen (ücretsiz cross-encoder): `BAAI/bge-reranker-v2-m3` (`HuggingFaceCrossEncoder` + `CrossEncoderReranker(top_n=3)` + `ContextualCompressionRetriever`)
+   - Alternatif (LLM sıralayıcı): `LLMListwiseRerank.from_llm(llm, top_n=3)`
+5. **Tam Hat:** Query Rewriting + Geniş Hybrid Havuz (8+8) + Reranking (`top_n=3`)
+
+- Tablonun ardından asistanda **hangi yöntemin seçildiği** ve **neden seçildiği** açıkça yazılacak. (Hiçbiri temel RAG'i geçmiyorsa temeli seçmek de geçerli bir karardır.)
+
+### Adım 5 · Arayüz Ekle
+- 13. haftadaki gibi `gradio` ile linkle açılabilen basit bir sohbet ekranı kurulacak (`gr.close_all()` + `gr.ChatInterface(fn=sohbet_v2, ...).launch()`).
+- Cevabın altında tekrarsız kaynak satırı: `kaynak_satiri(dokumanlar)` (`list(dict.fromkeys(...))`).
+- **Gradio 6** uyumluluğu: `content` liste dönebildiği için `metni_al()` yardımcısı.
+- Takip sorusu desteği: Son 4 mesajı alan `gecmisi_yaz(gecmis, son=4)` + `bagimsizlastir` zinciri (bağımsız soru / standalone question).
+- İsteğe bağlı: `multimodal=True` ve `gr.MultimodalTextbox(file_types=[".pdf"])` ile belge yükleme desteği.
+
+### Adım 6 · Rapor Hücresi Yaz
+Notebook'un sonuna **en az 10 cümlelik** bir Markdown rapor hücresi yazılacak ve aşağıdaki **6 sorunun tamamı** cevaplanacak:
+1. Belgelerin ne, neden onları seçtin?
+2. Chunk ayarların (`chunk_size`, `overlap`) ne ve neden?
+3. Temel RAG karnesi ne dedi, yanıldığı sorularda hata türü neydi?
+4. Karşılaştırma tablosu ne gösterdi, hangi yöntemi seçtin ve neden?
+5. Belgede olmayan sorularda asistan ne yaptı?
+6. En çok nerede zorlandın, tekrar yapsan neyi farklı yapardın?
+
+---
+
+## 4. Teknoloji ve Kütüphane Yığını
+
+| Katman | Teknoloji / Paket | Kullanım |
+| --- | --- | --- |
+| Ortam | Google Colab (+ isteğe bağlı T4 GPU) | Notebook çalıştırma; cross-encoder için GPU hızlandırır |
+| Depolama | Google Drive (`google.colab.drive`) | Belgeler ve kalıcı Chroma klasörü (`persist_directory`) |
+| Gizli Anahtarlar | Colab Secrets (`google.colab.userdata`) | API anahtarını koda yazmadan okuma |
+| Çerçeve | `langchain`, `langchain-core`, `langchain-community` | `Document`, `ChatPromptTemplate`, `RunnablePassthrough`, `StrOutputParser`, LCEL zincirleri |
+| Belge Yükleme | `pypdf` (`PyPDFLoader`) / `TextLoader` | PDF/TXT metin çıkarma |
+| Parçalama | `langchain-text-splitters` | `RecursiveCharacterTextSplitter` |
+| Embedding | `langchain-huggingface`, `sentence-transformers` | Türkçe destekli E5 (`intfloat/multilingual-e5-*`) |
+| Vektör DB | `chromadb`, `langchain-chroma` | Tek koleksiyon, `persist_directory`, `reset_collection()` |
+| Hybrid Search | `rank-bm25` | `BM25Retriever`, `EnsembleRetriever` |
+| Reranking | `sentence-transformers` (`BAAI/bge-reranker-v2-m3`) veya `LLMListwiseRerank` | Geniş havuzdan en iyi 3 parçayı seçme |
+| Ücretsiz LLM | `langchain-groq` (`ChatGroq`) veya `langchain-google-genai` (`ChatGoogleGenerativeAI`) | Claude yerine ücretsiz cevap/yeniden yazma modeli |
+| Karne Tablosu | `pandas` | 5 yöntemin Hit@3 ve doğru cevap karşılaştırma tablosu |
+| Arayüz | `gradio` | `gr.ChatInterface`, `gr.close_all()`, paylaşım linki |
+
+> **Not:** LangChain sürümleri hızlı değiştiği için `EnsembleRetriever`, `CrossEncoderReranker` ve `ContextualCompressionRetriever` import yolları Colab'daki kurulu sürüme göre doğrulanmalıdır.
+
+---
+
+## 5. Kod, Güvenlik ve Teslim Kuralları
+
+- **Kodlarda yorum satırı (`#`) olmayacak:** Teslim edilecek `.ipynb` içindeki kod hücrelerinde `#` yorum satırı bulunmayacak.
+- **API anahtarı güvenliği:** API anahtarı sadece Colab Secrets'ta duracak; notebook'a, GitHub reposuna, ekran görüntüsüne veya sohbete yapıştırılmayacak.
+- **Gradio link güvenliği:** Colab'da `launch()` herkese açık link üretir ve arkasında senin API kotan çalışır. Linki sunumda aç, sunum bitince `gr.close_all()` ile kapat (gerekirse `launch(auth=("kullanici", "sifre"))` kullan).
+- **Özgünlük ve açıklanabilirlik:** Yapay zekâ araçlarından yardım serbesttir; ancak sunumda **kodun her satırı** açıklanabilmelidir. Kopya projeler puan almaz.
+- **Zip içeriği (`ad_soyad_proje.zip`; grup ise iki soyadı, ör. `yilmaz_kaya_proje.zip`):**
+  - Baştan sona çalıştırılmış, **çıktıları görünür** `.ipynb` dosyası (sonunda rapor hücresiyle)
+  - Kullanılan belgeler (PDF veya TXT; çok büyükse kaynak linki)
+  - Sunum dosyası (PDF, **en az 5 slayt**)
+
+---
+
+## 6. Sunum Akışı (10 Dakika = ~6 dk Sunum + ~4 dk Soru-Cevap)
+
+1. **Belgeler ve amaç (1 dk):** Asistan kime, ne için yardım ediyor; hangi belgeler kullanıldı?
+2. **Canlı demo (2 dk):** Gradio arayüzünde 2-3 soru sor; **en az biri belgede olmayan bir soru** olsun.
+3. **Karne ve iyileştirmeler (2 dk):** Temel karne ne dedi, karşılaştırma tablosu ne gösterdi, hangi yöntemi seçtin ve neden?
+4. **Ne öğrendin (1 dk):** En çok nerede zorlandın, tekrar yapsan neyi farklı yapardın?
+
+---
+
+## 7. İlerleme Kontrol Listesi
+
+- [ ] Kurum / konu seçimi ve ücretsiz LLM sağlayıcısının belirlenmesi
+- [ ] En az 2 Türkçe belgenin toplanması ve boyut/kişisel veri/metin okunabilirliği doğrulaması (her biri ≥5 sayfa, toplam ≥20 sayfa)
+- [ ] Notebook kurulumu: belge okuma, kaynak etiketli chunking, kalıcı Chroma koleksiyonu
+- [ ] E5 embedding + ücretsiz LLM ile Temel RAG zinciri
+- [ ] En az 10 test soruluk karne (her belgeden ≥3, belgede olmayan ≥2; Hit@3, doğruluk, hata türü)
+- [ ] Hybrid Search, Query Rewriting, Reranking ve Tam Hat karşılaştırma tablosu + seçim gerekçesi
+- [ ] Gradio sohbet arayüzü (`kaynak_satiri`, `metni_al`, `gecmisi_yaz`, `bagimsizlastir`)
+- [ ] Notebook sonunda en az 10 cümlelik rapor hücresi (6 sorunun tamamı)
+- [ ] Kod hücrelerinde `#` yorum satırı ve API anahtarı sızıntısı kontrolü
+- [ ] Notebook'un baştan sona çalıştırılıp çıktılarının kaydedilmesi
+- [ ] En az 5 slaytlık sunum PDF'inin hazırlanması
+- [ ] `ad_soyad_proje.zip` paketlemesi ve Mergen'e yüklenmesi (25 Aralık Cuma 23:59'dan önce)

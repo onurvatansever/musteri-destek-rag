@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+chroma_db/
+bdm_chroma/
+*.zip
+.DS_Store
+Thumbs.db
