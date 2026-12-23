@@ -41,13 +41,18 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
 
 ### Adım 1 · Belgeleri Hazırla
 - Her belgeyi `PyPDFLoader` (PDF) veya `TextLoader` (TXT) ile oku.
-- `RecursiveCharacterTextSplitter` ile chunk'lara böl (`chunk_size` **karakter** cinsinden ölçülür; derste referans: `chunk_size=1000`, `chunk_overlap=200`).
+- `RecursiveCharacterTextSplitter` ile chunk'lara böl (`chunk_size` **karakter** cinsinden ölçülür).
+  - **Chunk boyutu notu (13. hafta):** Uzun yapılı yönetmeliklerde `1000 / 200` kullanılırken; kısa paragraflı destek/SSS rehberlerinde farklı konuların tek chunk'a karışmaması için **`500 / 100`** tercih edilebilir.
 - **Kaynak etiketi zorunluluğu:** `metadata["kaynak"]` içine mutlaka **belgenin adını** da yaz (yoksa iki belgedeki aynı madde/bölüm adları ayırt edilemez).
+- **Metin öneki kuralı (ders notebook'u):** Parçalamanın ardından `p.page_content = f"{p.metadata['kaynak']}: {p.page_content}"` ile kaynak bilgisini chunk metninin başına da ekle.
 - Bütün chunk'lar **aynı Chroma koleksiyonuna** girsin.
 - Kalıcılık için `persist_directory` kullan; yeniden çalıştırmada çift kayıt olmaması için `reset_collection()` uygula.
 
 ### Adım 2 · Temel RAG'i Kur
-- **Embedding:** `HuggingFaceEmbeddings` ile Türkçe destekli **E5** modeli (ör. `intfloat/multilingual-e5-small` veya `intfloat/multilingual-e5-base`). Gömme ve aramada **aynı model** kullanılmalı.
+- **Embedding (ders notebook'undaki tam ayar):** `HuggingFaceEmbeddings` ile **`intfloat/multilingual-e5-large`** modeli; E5 öneklerini LangChain'e açıkça ver:
+  - `encode_kwargs={"normalize_embeddings": True, "prompt": "passage: "}`
+  - `query_encode_kwargs={"normalize_embeddings": True, "prompt": "query: "}`
+  - Gömme ve aramada **aynı model** kullanılmalı.
 - **Vektör DB ve Retriever:** Kalıcı `Chroma` + `vektordb.as_retriever(search_kwargs={"k": 3})`.
 - **Zincir (LCEL):**
   `({"baglam": retriever | birlestir, "soru": RunnablePassthrough()} | prompt | llm | StrOutputParser())`
@@ -65,23 +70,26 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
   1. **Hit@3** (doğru chunk ilk 3'te getirildi mi?)
   2. **Cevabın doğru olup olmadığı** (sadakat / faithfulness + yanıt alakası)
   3. **Hata türü** (yanlışsa: **arama** hatası mı, **üretim** hatası mı?)
+- **Karne tablo sütunları (`karne_cikar` şablonu):** `soru`, `Hit@3`, `cevap doğru`, `hata türü`, `getirilen kaynaklar`, `cevap`.
 
 ### Adım 4 · İyileştirmeleri Karşılaştır
-12. haftada işlenen **üç iyileştirmenin hepsi** ve **tam hat**, temel RAG ile birlikte **tek bir karşılaştırma tablosunda** (her yöntem için **Hit@3** ve **doğru cevap sayısı**) kıyaslanacak:
+12. haftada işlenen **üç iyileştirmenin hepsi** ve **tam hat**, temel RAG ile birlikte **tek bir 5 satırlık karşılaştırma tablosunda** (`temel`, `hybrid`, `query rewriting`, `reranking`, `tam hat` — her yöntem için **Hit@3** ve **doğru cevap sayısı**) kıyaslanacak:
 
 1. **Temel RAG:** Vektör arama (`k=3`)
-2. **Hybrid Search:** `BM25Retriever` (Türkçe büyük/küçük harf uyumlu `kelimeler()` ön işlemeli) + `EnsembleRetriever` (adil karşılaştırma için ilk 3: `dokumanlar[:3]`)
+2. **Hybrid Search:** `BM25Retriever` (Türkçe `kelimeler()` ön işlemeli: `metin.replace("İ", "i").replace("I", "ı").lower()` + `re.findall(r"\w+", metin)`) + `EnsembleRetriever` (`weights=[0.5, 0.5]`, adil karşılaştırma için ilk 3: `dokumanlar[:3]`)
 3. **Query Rewriting:** `yeniden_yazici | retriever` (gündelik dilden belge diline çeviri)
 4. **Reranking:** BM25 (`k=8`) + Vektör (`k=8`) → en fazla 16 aday havuzu → **en iyi 3**:
-   - Önerilen (ücretsiz cross-encoder): `BAAI/bge-reranker-v2-m3` (`HuggingFaceCrossEncoder` + `CrossEncoderReranker(top_n=3)` + `ContextualCompressionRetriever`)
-   - Alternatif (LLM sıralayıcı): `LLMListwiseRerank.from_llm(llm, top_n=3)`
+   - **Önerilen (12. hafta 📌 notu — ücretsiz cross-encoder):** Colab'da **T4 GPU** aç (~2,3 GB ilk indirme, ekstra LLM API çağrısı yok):
+     - `HuggingFaceCrossEncoder(model_name="BAAI/bge-reranker-v2-m3", model_kwargs={"device": cihaz, "max_length": 512})`
+     - `CrossEncoderReranker(model=capraz, top_n=3)` + `ContextualCompressionRetriever(base_compressor=siralayici, base_retriever=havuz)`
+   - **Alternatif (LLM sıralayıcı):** `LLMListwiseRerank.from_llm(llm, top_n=3)` (yapılandırılmış çıktı / structured output desteği, ekstra API çağrısı ve ID doğrulaması gerektirir)
 5. **Tam Hat:** Query Rewriting + Geniş Hybrid Havuz (8+8) + Reranking (`top_n=3`)
 
 - Tablonun ardından asistanda **hangi yöntemin seçildiği** ve **neden seçildiği** açıkça yazılacak. (Hiçbiri temel RAG'i geçmiyorsa temeli seçmek de geçerli bir karardır.)
 
 ### Adım 5 · Arayüz Ekle
 - 13. haftadaki gibi `gradio` ile linkle açılabilen basit bir sohbet ekranı kurulacak (`gr.close_all()` + `gr.ChatInterface(fn=sohbet_v2, ...).launch()`).
-- Cevabın altında tekrarsız kaynak satırı: `kaynak_satiri(dokumanlar)` (`list(dict.fromkeys(...))`).
+- **Kaynak satırı:** `kaynak_satiri(dokumanlar)` çıktısı **`"\n\n📎 Kaynaklar: "`** ile başlamalıdır (`list(dict.fromkeys(...))` ile tekrarsız); böylece `metni_al()` içindeki `icerik.split("\n\n📎")[0]` kuralı Gradio geçmişinden kaynak/hata ayıklama satırlarını temizleyerek `bagimsizlastir`'a yalnızca asıl cevabı gönderir.
 - **Gradio 6** uyumluluğu: `content` liste dönebildiği için `metni_al()` yardımcısı.
 - Takip sorusu desteği: Son 4 mesajı alan `gecmisi_yaz(gecmis, son=4)` + `bagimsizlastir` zinciri (bağımsız soru / standalone question).
 - İsteğe bağlı: `multimodal=True` ve `gr.MultimodalTextbox(file_types=[".pdf"])` ile belge yükleme desteği.
@@ -115,7 +123,21 @@ Notebook'un sonuna **en az 10 cümlelik** bir Markdown rapor hücresi yazılacak
 | Karne Tablosu | `pandas` | 5 yöntemin Hit@3 ve doğru cevap karşılaştırma tablosu |
 | Arayüz | `gradio` | `gr.ChatInterface`, `gr.close_all()`, paylaşım linki |
 
-> **Not:** LangChain sürümleri hızlı değiştiği için `EnsembleRetriever`, `CrossEncoderReranker` ve `ContextualCompressionRetriever` import yolları Colab'daki kurulu sürüme göre doğrulanmalıdır.
+### Sabitlenmiş Ders Paket Sürümleri ve Doğrulanmış Import Yolları
+
+12. ve 13. hafta ders notebook'larında doğrulanmış paket sürümleri (`langchain-anthropic` yerine ücretsiz LLM sağlayıcı paketi eklenecek):
+
+```bash
+pip -q install "langchain-core==1.9.2" "langchain-text-splitters==1.2.0" "langchain-community==0.4.2" "langchain-classic==1.1.0" "langchain-chroma==1.2.0" "langchain-huggingface==1.3.0" "chromadb==1.5.9" "sentence-transformers==5.7.0" "rank_bm25==0.2.2" "pypdf==6.17.0" "gradio==6.33.1"
+```
+
+*(Ücretsiz LLM için ek olarak `langchain-groq` veya `langchain-google-genai` kurulur.)*
+
+Doğrulanmış import yolları:
+- `from langchain_classic.retrievers import EnsembleRetriever, ContextualCompressionRetriever`
+- `from langchain_classic.retrievers.document_compressors import CrossEncoderReranker, LLMListwiseRerank`
+- `from langchain_community.retrievers import BM25Retriever`
+- `from langchain_community.cross_encoders import HuggingFaceCrossEncoder`
 
 ---
 
