@@ -18,6 +18,17 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
   - **25 Aralık 2026 Cuma, 23:59:** Proje teslimi (Mergen, tek `.zip` dosyası — geç teslim kabul edilmez)
   - **28 Aralık 2026 Pazartesi:** Son ders, sunumlar (proje başına sorular dahil **10 dakika**)
 
+### Kesinleşen Proje Kararları
+- **Çalışma Şekli:** Tek kişi (`ad_soyad_proje.zip`)
+- **Çalışma Ortamı:** Google Colab **T4 GPU**
+- **Ücretsiz LLM:** Google AI Studio — **Gemini Flash** (`langchain-google-genai`, Colab Secrets anahtar adı: `GOOGLE_API_KEY`)
+- **Hedef Kurum:** Trendyol (ve kargo/teslimat tarafı için resmi Trendyol Express müşteri sayfaları)
+- **Belge Formatı:** Temiz, düzenli başlıklı **`.txt`** (`=== ... ===` ve `SORU:` / `CEVAP:` işaretçileriyle, %100 orijinal resmi Türkçe metin)
+- **Seçilen ve Doğrulanan Belgeler (`belgeler/` — Toplam 16.210 kelime ≈ 40,52 sayfa):**
+  1. `belgeler/trendyol_uyelik_sozlesmesi.txt` — **3.968 kelime (~9,92 sayfa)** · 9 madde (`trendyol.com/uyelik_sozlesmesi`)
+  2. `belgeler/trendyol_yardim_sss.txt` — **8.750 kelime (~21,88 sayfa)** · 13 kategori, 122 SSS (`trendyol.com/yardim`)
+  3. `belgeler/trendyol_express_kargo_teslimat.txt` — **3.492 kelime (~8,73 sayfa)** · 7 bölüm, 23 müşteri SSS (`trendyolexpress.com`)
+
 ---
 
 ## 2. Belge Kuralları (Elenme Sebebi)
@@ -165,8 +176,8 @@ Doğrulanmış import yolları:
 
 ## 7. İlerleme Kontrol Listesi
 
-- [ ] Kurum / konu seçimi ve ücretsiz LLM sağlayıcısının belirlenmesi
-- [ ] En az 2 Türkçe belgenin toplanması ve boyut/kişisel veri/metin okunabilirliği doğrulaması (her biri ≥5 sayfa, toplam ≥20 sayfa)
+- [x] Kurum / konu seçimi ve ücretsiz LLM sağlayıcısının belirlenmesi (Trendyol · Colab T4 GPU · Gemini Flash / Google AI Studio · tek kişi)
+- [x] En az 2 Türkçe belgenin toplanması ve boyut/kişisel veri/metin okunabilirliği doğrulaması (3 `.txt` belge, her biri ≥5 sayfa, toplam 16.210 kelime ≈ 40,52 sayfa)
 - [ ] Notebook kurulumu: belge okuma, kaynak etiketli chunking, kalıcı Chroma koleksiyonu
 - [ ] E5 embedding + ücretsiz LLM ile Temel RAG zinciri
 - [ ] En az 10 test soruluk karne (her belgeden ≥3, belgede olmayan ≥2; Hit@3, doğruluk, hata türü)

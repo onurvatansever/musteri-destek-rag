@@ -1,0 +1,695 @@
+BELGE: Trendyol Yardım Merkezi - Sıkça Sorulan Sorular
+KAYNAK: https://www.trendyol.com/yardim
+
+=== KATEGORİ: Popüler Sorular ===
+Kaynak: https://www.trendyol.com/yardim/populer-sorular
+
+SORU: Ücret iadem ne zaman yapılır?
+CEVAP: - İptal ettiğiniz ürünün ücret iadesi bankanıza bağlı olarak değişkenlik gösterebilir. Bu süre yaklaşık 1 haftayı bulabilir.
+- İade ettiğiniz ürünün ücret iade süreci aşağıdaki gibidir;
+• Ürün satıcıya ulaştıktan sonra en geç 48 saat içerisinde iade şartlarına uygunluğu kontrol edilir.
+• Ürün iade şartlarına uygunsa, iadeniz onaylanır ve ücret iadeniz bankanıza bağlı olarak 2-10 iş günü içerisinde ödeme yapmış olduğunuz kartınıza yansır.
+• Ürün iade şartlarına uygun değilse adresinize geri gönderilir.
+Not:
+• Bankanıza ücret iadesi yapıldığında üyelik e-posta adresinize bilgilendirme mesajı gönderilir. Tutarın kartınıza/hesabınıza yansıma süresi bankanıza bağlıdır.
+• Banka kartına yapılan iadenlerin hesabınıza yansıma süresi daha uzundur.
+• Bankanızdan ücret iadesi kontrolü yapmak için “Hesabım” > “Siparişlerim“ adımından referans numaranızı görüntüleyebilirsiniz.
+• Taksitli yapılan alışverişlerin ücreti bankaya tek seferde ödenir ancak bankanız bu tutarı kredi kartınıza taksitli bir şekilde iade eder.
+
+SORU: Siparişimin teslimat adresini veya alıcı adını değiştirebilir miyim?
+CEVAP: Değişiklik talebinizi “Hesabım” bölümünden “Trendyol Asistan“ butonuna tıklayarak bize iletebilirsiniz. Biz de bu talebinizi kargo firmaları ile paylaşacağız.
+
+SORU: Siparişim ne zaman gelir?
+CEVAP: • Satın aldığınız ürünler Hesabım->Siparişlerim->Sipariş Detay sayfasında belirtilen teslimat tarih aralığında teslim edilir.
+• Üründe “Hızlı Teslimat” etiketi bulunuyorsa siparişiniz en geç bir sonraki iş günü kargoya verilir. “Bugün Kargoda” etiketi bulunuyorsa siparişiniz aynı gün içerisinde kargoya verilir.
+• Sipariş dağıtıma çıktığında kargo firması tarafından SMS ile bilgilendirilirsiniz.
+• Kargoya verildikten sonra siparişinizin kargo aşamalarını Hesabım->Siparişlerim->Sipariş Detay sayfasında bulunan "Kargom Nerede?" linkinden takip edebilirsiniz.
+
+SORU: Siparişimi nasıl iptal edebilirim?
+CEVAP: Yanlış ürün sipariş ettiyseniz veya fikrinizi değiştirdiyseniz ürünlerinizin kargo hazırlıkları başlamadan önce aşağıdaki şekilde kolayca iptal edebilirsiniz.
+- “Siparişlerim” > “Detaylar/Sipariş Detayı” > “Sipariş İptal” adımlarını takip ederek.
+- “Hesabım” bölümünde yer alan “Yardım” adımından “Canlı Yardıma Bağlan” a tıkladığınızda açılan sayfada “İptal ve İade” yi seçerek.
+Ürünleriniz kargolanmak üzere hazırlanmaya başlandıysa (faturanız kesildiyse) veya kargoya verildiyse iptal edilemez. Bu durumda ürünü teslim aldığınızda iade edebilirsiniz.
+İPUCU:
+Ücret iade işlemleri 2 iş günü içerisinde tamamlanır. İadeniz tamamlanıp bankanıza iadeniz yapıldığında email ile bilgilendirilirsiniz.
+
+SORU: Kampanyadan yararlandığım bir siparişte iptal ya da iade yaparsam kampanya iptal olur mu?
+CEVAP: • İptal ya da iade gerçekleştirildiği halde kampanya koşulları sağlanmaya devam ediyorsa kampanya iptal olmaz.
+• İptal ya da iade sonrası siparişte kalan ürünler kampanya şartlarını sağlamaya yetmiyorsa, ücret iadesi, iptal ya da iade edilen ürünler için kampanyadan gelen indirim tutarı düşülerek yapılır.
+
+SORU: Gel Al Noktası nedir?
+CEVAP: • Gel Al noktaları, kargonuzu evinizde beklemek zorunda kalmadan kolay ve güvenli şekilde kendiniz teslim alabileceğiniz noktalardır.
+• Siparişini verirken Gel Al noktası seçeneği üzerinden sana en yakın noktayı seçip, siparişin ulaştığında sipariş detay sayfanda yer alan veya gelen SMS'teki şifre ile ürününü rahatça alabilirsin.
+• Siparişin Gel Al noktasına ulaştıktan sonra 5 gün içerisinde alman gerekir. 5 gün içerisinde teslim alınmayan ürünler, satıcıya iade olarak geri gönderilir.
+• Eğer şifrene sipariş detay sayfasından veya SMS'ten ulaşamıyorsan;
+- Kargo otomatı ise otomat üzerinden şifreni yenileyebilirsin.
+- Esnaf noktası ise nokta yetkilisi aracılığıyla şifreni yenileyebilirsin.
+- Kargo şubesi ise şubeye gitmeden önce şifre gönderilmemektedir, şube personeli sizi yönlendirecektir.
+Daha fazla bilgi için linkine tıklayabilirsin.
+
+SORU: Ürün veya siparişim ile ilgili taleplerimi/sorularımı nasıl iletebilirim?
+CEVAP: Ürün özellikleri ile ilgili olan sorularınızı ürünün altında yer alan Satıcı Soruları bölümünü tıklayarak sorabilir, satıcıdan 48 saat içerisinde dönüş alabilirsiniz. Siparişiniz ile ilgili sorularınızı veya taleplerinizi Sipariş Detay'da yer alan Soru Sor bölümünden iletebilirsiniz. 3 iş günü içerisinde satıcıdan dönüş alabilirsiniz.
+
+SORU: Sağlık beyanı nedir?
+CEVAP: Sağlık beyanı, insan sağlığına doğrudan veya dolaylı olarak faydalı olduğunu yahut hastalıklara veya belirtilerine karşı etkili olduğunu, koruduğunu, tedavi ettiğini belirten, ileri süren veya ima eden her türlü ifadedir. (Metabolizmayı hızlandırır, sindirim sistemini düzenler, kolajen sentezini sağlar vb).
+
+=== KATEGORİ: İade ===
+Kaynak: https://www.trendyol.com/yardim/iade
+
+SORU: Aldığım ürünleri nasıl iade edebilirim?
+CEVAP: - "Hesabım" > "Siparişlerim" > "Detaylar" > "İade Kargo Kodu Oluştur" adımlarını takip edip iade edilecek ürün ve iade nedenini seçin. Aynı üründen birden fazla satın aldıysanız iade edilecek ürün adedini de seçin.
+- İade etmek istediğiniz ürünlerin uygunluğuna göre size önerilen iade seçeneklerinden birini seçin.
+- Kargo seçiminizi yapın.
+- Ekranda çıkan iade kargo kodunu not alın. İade kargo kodunuza siparişlerim sayfasından ve e-posta adresinize gönderilen bilgilendirme mesajından da ulaşabilirsiniz.
+- İade kodu aynı olan ürünleri faturasıyla beraber aynı pakete koyun ve paketin sağlam olduğundan emin olun. İade kodu farklı olan ürünler aynı kargoya verilse bile farklı paketler halinde verilmelidir. • Faturanız yoksa aşağıdaki bilgileri boş bir kağıda yazıp iade paketinin içine koyup iadenizi yapabilirsiniz. Ad Soyad: Sipariş No: İade Nedeni:
+- Seçtiğiniz iade yöntemine göre 7 gün içinde paketinizi kargo şubesine veya seçtiğiniz gel al noktasına teslim edin. Eğer adresten iade seçeneğini seçtiyseniz paketinizi randevu gününde adresinize gelecek görevliye teslim edin. 7 günü geçirdiğiniz durumda yeniden iade kargo kodu almanız gerekir.
+
+SORU: İade politikanız nedir?
+CEVAP: 1- Ürünün iade süresi elinize ulaştıktan sonra 15 gündür.
+2- İadenin kabul edilebilmesi için ürünün;
+- Paketi hasar görmemiş ve kullanılmamış olması
+- Tüm aksesuarları ve orijinal kutusu ile beraber iade edilmesi gerekmektedir.
+3-Aşağıdaki ürünlerin iadesinin kabul edilebilmesi için ürünün ambalajı açılmamış, denenmemiş, bozulmamış ve kullanılmamış olması gerekmektedir.
+• Sağlık ve hijyen açısından uygun olmayan ürünler (Kozmetik ve kişisel bakım ürünleri,parfüm, epilatör, tıraş makinesi, kulaklık, iç giyim ürünleri, mayo, bikini vb.)
+• Kopyalanabilir yazılım ve programlar (DVD, VCD, CD, kasetler vb.)
+• Kitap ve kırtasiye sarf malzemeleri (toner, kartuş, şerit vb.)
+4- Tek kullanımlık ürünlerin ve hızlı bozulan veya son kullanma tarihi geçme ihtimali olan ürünlerin iadesi kabul edilmemektedir.
+5- Kurulum gerektiren ürünler yetkili servis bilgisi olmadan açılırsa iade kapsamı dışında kalır.
+- Beyaz eşya (buzdolabı, bulaşık makinesi, çamaşır makinesi)
+- Fırınlar (gaz, elektrik, mikrodalga)
+- Set üstü ocaklar, aspiratörler, ütüler, vantilatör, ısıtıcılar, soğutucular
+- Televizyon • Bu ürünlerin kutu açılışında herhangi bir hasar/kusur tespit edilirse, ürünü iade edebilmek için yetkili servis çalışanlarına durum tespit tutanağı doldurtmanız gerekir (Tutanakta sorunun detalı açıklandığından emin olunuz!). Bu belgeyi aldıktan sonra ürünü iade edebilirsiniz.
+6- Finansal piyasalardaki dalgalanmalara bağlı olan ve satıcının kontrolünde olmayan, fiyatı değişiklik gösteren mal veya hizmetler için cayma hakkı kullanılamaz. (altın, gümüş vb.)
+
+SORU: İade için benden herhangi bir ücret alınacak mı?
+CEVAP: • İadelerinizi seçtiğiniz herhangi bir iade yöntemi ile ÜCRETSİZ gönderebilirsiniz.
+• Kargo bedava kampanyasıyla oluşturulan siparişler için iade sonrası kalan tutar kampanya şartını sağlamazsa iade edilecek ürün bedelinden teslimatınızın kargo ücreti düşebilir.
+
+SORU: Farklı teslimatlarımı tek seferde iade edebilir miyim?
+CEVAP: • Her teslimatın kendi iade kodu vardır ve sadece bu iade koduna ait ürünlerle bir paket hazırlanması gerekir.
+• Farklı iade koduna ait ürünler aynı anda aynı iade yöntemiyle iadeye gönderilse bile farklı paketler hazırlanmalıdır.
+• Sipariş detay sayfasından oluşturduğunuz iade kodunun hangi ürünler için olduğunu görebilirsiniz.
+
+SORU: İade kargo kodumu kaybettim, ne yapabilirim?
+CEVAP: İade kargo kodunuza:
+• trendyol.com ve mobil uygulamalarda yer alan "Hesabım" bölümü "Siparişlerim" sekmesinden
+• İade talebi oluşturduktan sonra üyelik mail adresinizde gönderilen bilgilendirme mesajından ulaşabilirsiniz.
+
+SORU: Ücret iadem ne zaman yapılır?
+CEVAP: İptal ettiğiniz ürünün ücret iadesi bankanıza bağlı olarak değişkenlik gösterebilir. Bu süre yaklaşık 10 günü bulabilir.
+İade ettiğiniz ürünün ücret iade süreci aşağıdaki gibidir;
+• Ürün satıcıya ulaştıktan sonra en geç 2 iş günü içerisinde iade şartlarına uygunluğu kontrol edilir.
+• Ürün iade şartlarına uygunsa, iadeniz onaylanır ve ücret iadeniz bankanıza bağlı olarak 2-10 gün içerisinde ödeme yapmış olduğunuz kartınıza yansır.
+• Ürün iade şartlarına uygun değilse adresinize geri gönderilir.
+Not:
+• Bankanıza ücret iadesi yapıldığında üyelik e-posta adresinize bilgilendirme mesajı gönderilir. Tutarın kartınıza/hesabınıza yansıma süresi bankanıza bağlıdır.
+• Banka kartına yapılan iadenlerin hesabınıza yansıma süresi daha uzundur.
+• Bankanızdan ücret iadesi kontrolü yapmak için “Hesabım” > “Siparişlerim“ adımından referans numaranızı görüntüleyebilirsiniz.
+• Taksitli yapılan alışverişlerin ücreti bankaya tek seferde ödenir ancak bankanız bu tutarı kredi kartınıza taksitli bir şekilde iade eder.
+
+SORU: 15 günlük iade sürem doldu, ürünü iade edebilir miyim?
+CEVAP: • Mesafeli Satış Sözleşmesine göre internetten veya mobilden satın alınan bir ürünü iade etme süresi 15 gündür. 15 günlük süre ürünün size teslim edildiği gün başlar.
+Not: Eksik/Kusurlu/Yanlış gönderilen ürünlerin iade süresi 30 gündür. Müşteri hizmetlerine ulaşarak iade kodu alabilirsiniz.
+
+SORU: Kampanyadan yararlandığım bir siparişte iptal ya da iade yaparsam kampanya iptal olur mu?
+CEVAP: • İptal ya da iade gerçekleştirildiği halde kampanya koşulları sağlanmaya devam ediyorsa kampanya iptal olmaz.
+• İptal ya da iade sonrası siparişte kalan ürünler kampanya şartlarını sağlamaya yetmiyorsa, ücret iadesi, iptal ya da iade edilen ürünler için kampanyadan gelen indirim tutarı düşülerek yapılır.
+
+SORU: Kargo firması iademi almaya gelmedi ne yapabilirim?
+CEVAP: - Seçtiğiniz iade türü "Adresimden alınsın" ise;
+- Trendyol Express randevu gününde iadenizi alamadıysa bir sonraki iş günü adresinize bir uğrama daha yapacaktır. Dilerseniz kargo takip linkinden yeni randevu gününüzü seçebilirsiniz
+- Aldığınız iade kodu Horoz Lojistik veya Ceva Lojistik'e ait ise; İade kodunu oluşturduğunuzda iadenizin adresinizden alınması talebi lojistik firmalarına otomatik olarak iletilir. Detaylar için lojistik firmalarıyla iletişime geçebilirsiniz: 1. Ceva Lojistik için 0 216 999 24 40 2. Horoz Lojistik için 0850 202 33 50
+- Aldığınız iade kodu aşağıdaki kargo firmalarından birine aitse paketinizi kargo şubesine teslim etmeniz gerekmektedir. Ancak kargo firmasıyla iletişime geçerek adresinize kurye talep edebilirsiniz. a. Aras Kargo için 444 25 52 b. DHL eCommerce için 0850 222 06 06 c. Sürat Kargo için 0850 202 02 02 d. PTT Kargo için 44 1 788 e. Yurtiçi Kargo için 444 99 99 f. Kolay gelsin için 444 48 62
+
+SORU: Faturamı kaybettim, nasıl iade yapabilirim?
+CEVAP: Bireysel siparişlerde iade sürecinde fatura şartı aranmamaktadır. Kurumsal siparişler için satıcı adına iade faturası düzenlemeli ve iade kodu alma adımında sisteme yüklemelisiniz.
+Not: Faturanıza Sipariş Detay sayfasındaki Faturamı Görüntüle butonuna tıklayarak veya Trendyol Asistan'dan ”Faturama nasıl ulaşabilirim?” başlığına tıklayarak ulaşabilirsiniz
+
+SORU: Mobilya ürünümün iadesini nasıl yapabilirim?
+CEVAP: Detaylı bilgiye ulaşmak için tıklayınız.
+
+SORU: İademi seçtiğim iade türünün dışında bir yöntemle gönderebilir miyim?
+CEVAP: İade kargo kodunuzu oluştururken "Adresimden alınsın" seçtiyseniz paketinizin belirtilen kargo firması personelleri tarafından seçtiğiniz adresten alınması gerekmektedir. Kendiniz kargo şubesine ya da gel noktasına bırakmak istiyorsanız iade kodunuzu iptal ederek seçtiğiniz yöntemle yeniden oluşturmalısınız. İadeniz "Kargo şubesine bırakacağım" türündeyse paketinizi sadece belirtilen kargo firmasının herhangi bir şubesine bırakmanız gerekmektedir. İadeniz "Gel Al Noktasına bırakacağım" türündeyse paketinizi sadece seçtiğiniz gel noktasına bırakabilirsiniz.
+
+SORU: İademin adresimden alınacağı randevu tarihini güncelleyebilir miyim?
+CEVAP: İadenizin adresinizden alınacağı randevu tarihini iade gönderiniz için oluşturulan takip linkinin "Gönderi işlemleri" sekmesinden veya ilgili kargo firması ile iletişime geçerek güncelleyebilirsiniz.
+
+SORU: İademi bırakacağım gel noktasını değiştirebilir miyim?
+CEVAP: İade etmek istediğiniz ürüne ait iade kargo kodu sadece seçtiğiniz Gel Al Noktası için geçerlidir. Eğer yeni bir gel noktası seçmek istiyorsanız iade kodunuzu iptal edip yeniden iade kargo kodu oluşturarak gel al noktanızı değiştirebilirsiniz.
+
+SORU: Tüm iade seçenekleri bana çıkmıyor ne yapabilirim?
+CEVAP: İade etmek istediğiniz ürüne, satıcıya, adresinize veya kargo firmasına göre Trendyol'un size sunduğu yöntemler değişiklik gösterebilir. Örneğin büyük ve ağır ürünler için sadece adresinizden iade alınacak şekilde iade kodu oluşturulur. İade kodu oluştururken sadece karşınıza çıkan seçeneklerden birini seçebilirsiniz, tek seçenek olduğu durumlarda ise izlenmesi gereken adımlar hakkında yönlendirilirsiniz.
+
+=== KATEGORİ: Kargo ve Teslimat ===
+Kaynak: https://www.trendyol.com/yardim/kargo-ve-teslimat
+
+SORU: Siparişimin teslimat adresini veya alıcı adını değiştirebilir miyim?
+CEVAP: Değişiklik talebinizi “Hesabım” bölümünden “Trendyol Asistan“ butonuna tıklayarak bize iletebilirsiniz. Biz de bu talebinizi kargo firmaları ile paylaşacağız.
+
+SORU: Teslimat ücreti var mı?
+CEVAP: • Standart kargo ücreti 59.99 TL'dir.
+• "Kargo bedava" kampanyası olan ürünlerde ise kargo ücretsizdir.
+
+SORU: Siparişim ben adresimde yokken gelmiş.
+CEVAP: • Kargo firması adresinizde bulunamamanız durumunda paketinizi şubenizden alabileceğinizi bildiren bir not bırakır.
+• 3 gün içerisinde paketinizi belirtilen şubeden almazsanız siparişiniz trendyol’a iade edilir.
+•Horoz, Ceva ve Trendyol Express firmalarında şubeden teslim alma süreci bulunmamaktadır.
+
+SORU: Teslimat sırasında nelere dikkat etmeliyim?
+CEVAP: Siparişinizi her zaman kargo görevlisinin yanında kontrol edin.
+• Kargo paketinde veya üründe hasar varsa, teslim almadan paketi kargo firması ile iade gönderebilirsiniz.
+Kargo görevlisine “Hasar Tespit Tutanağı” tutturun.
+Kargo teslim fişini imzaladıktan sonra içerik ve adet kontrolü yaparak kargoyu teslim almama kararı vermeniz halinde sipariş ekranından iade kargo kodu oluştur seçeneği ile iade kodu alın.
+Ürünü/kutuyu bu tutanak ve fatura ile birlikte kargo görevlisine teslim edip trendyol’a geri gönderin.
+• Ürünü teslim aldıktan sonra yetkili servis tarafından kurulumu gereken buzdolabı, çamaşır makinesi, televizyon gibi elektronik kategorisi siparişleriniz için;
+Paket yetkili servis bilgisi olmadan açılırsa ürün iade kapsamı dışında kalır.
+Yetkili servis kurulumu esnasında sorun tespit edilirse yetkili servis raporu ile ürünü iade edilebilirsin.
+İPUCU:
+Teknik servis kurulumu gerektiren ürünlerin kutularında bu bilgi yer alır.
+Yukarıdaki adımları takip ederken yaşadığınız bir sorun olursa yardım sayfamızın altında yer alan “Canlı Yardım”alanından bize ulaşarak destek alabilirsiniz.
+
+SORU: Yurtdışına teslimatınız var mı?
+CEVAP: • Trendyol olarak birçok Avrupa ülkesine teslimat yapıyoruz. Şu anda gönderim yaptığımız ülkeler: Almanya, Hollanda, Fransa, Büyük Britanya, Belçika, İspanya, Avusturya, Çek Cumhuriyeti, Macaristan, İrlanda, İtalya, Portekiz, Lüksemburg, Finlandiya, Polonya, Danimarka, İsveç, Slovakya, Yunanistan, Romanya, Hırvatistan, Estonya, Letonya, Malta , Bulgaristan, Slovenya ve Litvanya.
+• Almanya'da yaşıyorsanız siparişlerinizi trendyol.de üzerinden verebilirsiniz.
+• Diğer ülkelerden birinde yaşıyorsanız en.trendyol.com üzerinden ülke seçimi yaparak sipariş verebilirsiniz.
+
+SORU: Resmi tatil günlerinde teslimat yapılıyor mu?
+CEVAP: • Kargo firmaları pazar günleri hariç eve teslimat yapmaktadır.
+
+SORU: Kargom nerede?
+CEVAP: Siparişiniz kargoya teslim edildiğinde “Trendyol.com | Siparişiniz kargoya verildi” başlıklı bilgilendirme mesajı ve kargo firmasından bilgi SMS’i alırsınız.
+Bu SMS ve bilgi mesajı geldikten sonra kargonuzu 2 şekilde takip edebilirsiniz:
+• Bilgi mesajının içerisinde yer alan “Kargo Takip” linkinden
+• "Hesabım" bölümünde “Siparişlerim“ sekmesinde bulunan “Kargom Nerede?" linkinden
+
+SORU: Gel Al Noktası nedir?
+CEVAP: • Gel Al noktaları, kargonuzu evinizde beklemek zorunda kalmadan kolay ve güvenli şekilde kendiniz teslim alabileceğiniz noktalardır.
+• Siparişini verirken Gel Al noktası seçeneği üzerinden sana en yakın noktayı seçip, siparişin ulaştığında sipariş detay sayfanda yer alan veya gelen SMSteki şifre ile ürününü rahatça alabilirsin.
+• Siparişin Gel Al noktasına ulaştıktan sonra (TEX,Sürat, DHL eCommerce ve Aras) 5 gün içerisinde alman gerekir. 5 gün içerisinde teslim alınmayan ürünler, satıcıya iade olarak geri gönderilir.
+• Eğer şifrene sipariş detay sayfasından veya SMSten ulaşamıyorsan;
+Kargo otomatı ise otomat üzerinden şifreni yenileyebilirsin.
+Esnaf noktası ise nokta yetkilisi aracılığıyla şifreni yenileyebilirsin.
+Kargo şubesi ise şubeye gitmeden önce şifre gönderilmemektedir, şube personeli sizi yönlendirecektir.
+Daha fazla bilgi için linkine tıklayabilirsin.
+
+SORU: Mobilya siparişimin teslimatıyla ilgili detaylı bilgiye ulaşmak istiyorum
+CEVAP: Detaylı bilgiye ulaşmak içintıklayınız.
+
+SORU: Trendyol’da yer alan “Hızlı Satıcı” rozeti ne anlama gelmektedir?
+CEVAP: • Hızlı Satıcı rozeti, siparişlerinin %90'ını 24 saat içinde kargolayan satıcılara verilir.
+
+SORU: Siparişim ne zaman gelir?
+CEVAP: • Satın aldığınız ürünler Hesabım->Siparişlerim->Sipariş Detay sayfasında belirtilen teslimat tarih aralığında teslim edilir.
+• Üründe “Hızlı Teslimat” etiketi bulunuyorsa siparişiniz en geç bir sonraki iş günü kargoya verilir. “Bugün Kargoda” etiketi bulunuyorsa siparişiniz aynı gün içerisinde kargoya verilir.
+• Sipariş dağıtıma çıktığında kargo firması tarafından SMS ile bilgilendirilirsiniz.
+• Kargoya verildikten sonra siparişinizin kargo aşamalarını Hesabım->Siparişlerim->Sipariş Detay sayfasında bulunan "Kargom Nerede?" linkinden takip edebilirsiniz.
+
+=== KATEGORİ: Siparişler ===
+Kaynak: https://www.trendyol.com/yardim/siparisler
+
+SORU: Siparişimi hediye paketi yaptırabilir miyim?/ Hediye notu ekletebilir miyim?
+CEVAP: • Evet, hediye paketi yapılabilen ürünlerde mobil uygulama üzerinden ürünü satın aldıktan sonra 1 saat içerisinde hediye paketi/notu talebinizi ödeme tamamlandıktan sonra çıkan ekrandaki “Hediye Paketi Yap” butonu üzerinden ya da Siparişlerim->Sipariş Detay->Hediye Paketi Yap adımlarını izleyerek satıcıya iletebilirsiniz.
+• Hediye paketi yapılabilir ürünlerin, ürün detay sayfasında “Hediye paketi yapılabilir” bilgisi gösterilmektedir.
+
+SORU: Elime ulaşan ürün için beden/numara değişimi yapabilir miyim?
+CEVAP: • Satılan ürünlerin sınırlı sayıda stoğu olmasından dolayı değişim sürecimiz yoktur.
+• Elinizdeki ürünü hiçbir ücret ödemeden iade ederek size uygun bedeni/numarayı yeniden sipariş verebilirsiniz.
+• İade işlemleri için “İade işlemini nasıl yapabilirim?” bölümündeki adımları izleyin.
+
+SORU: Kargodaki siparişimi iptal etmek istiyorum.
+CEVAP: • Ana sayfada yer alan "Hesabım" bölümünde bulunan “Siparişlerim“ sekmesinden siparişinizin durumunu kontrol edin.
+• Eğer siparişiniz “Kargoya Verildi” statüsünde ise iptal yapılamaz.
+• Ürünleriniz kargolanmak üzere hazırlanmaya başlandıysa (faturanız kesildiyse) veya kargoya verildiyse iptal edilemez. Bu durumda ürünü teslim aldığınızda iade edebilirsiniz.
+• İade işlemleri için “İade işlemini nasıl yapabilirim?” bölümündeki adımları izleyin.
+
+SORU: Siparişim iptal edilmiş
+CEVAP: Oluşturduğunuz bazı siparişler sistemimiz tarafından riskli bulunduğu zaman veya diğer iptal nedenlerinin söz konusu olması halinde güvenliğiniz nedeniyle otomatik olarak iptal edilebilir ve üyelik hesabınız askıya alınabilir. Siparişinizin iptal edilme nedenini üyelik e-mail adresinize gönderilen mailden de öğrenebilirsiniz.
+Hesabınıza tekrar erişebilmek için aşağıdaki iletişim kanalından bizimle irtibata geçin.
+“Hesabım” bölümünde “Yardım“ sekmesinde yer alan “Canlı Yardıma Bağlan” butonu
+
+SORU: Siparişim eksik gönderilmiş
+CEVAP: • Siparişinizi her zaman kargo görevlisinin yanında açın.
+Paket içeriği eksik veya yanlışsa:
+- Kargoyu kesinlikle teslim almayın.
+- Kargo görevlisine “Hasar Tespit Tutanağı” tutturun.
+- Ürünü/kutuyu bu tutanak ve fatura ile birlikte trendyol’a geri gönderin.
+- Durumla ilgili aşağıdaki iletişim kanallarından bizimle irtibata geçin.
+“Hesabım” bölümünde “Yardım“ sekmesinde yer alan “Canlı Yardıma Bağlan” butonu
+• Ürünü kargo görevlisinin yanında açmadıysanız durumun detaylı açıklamasını ve birkaç fotoğraf ile birlikte talebinizi yukarıdaki iletişim kanallarından bize iletin. Uzman Müşteri Danışmanı talebinizi inceleyecek ve en kısa sürede dönüş yapacaktır.
+
+SORU: Kullanmakta olduğum ürünüm arızalandı, onarımı için ne yapmalıyım?
+CEVAP: • Garanti Belgesine sahip ürünler teknik servis garantisi ve Trendyol güvencesindedir.
+• Garanti süresi kapsamında sorun yaşıyorsanız aşağıdaki adımları izleyin.
+Garanti belgesi üzerinde bulunan garantör firma ile irtibata geçerek ürününüzü incelenmesi için firmaya gönderin.
+Garantör firmaya ulaşmakta sorun yaşıyorsanız Trendyol Müşteri Hizmetleri Ekibi'nden destek alabilrisiniz.
+• Arızalı olması sebebiyle trendyol’a gönderilecek ürünler gerekli incelemenin yapılması için tedarikçi firmaya yönlendirilir. Analiz süresi 21 iş gündür.
+• Uygulanacak işlem tedarikçi firmanın / yetkili servisin ürün ile ilgili vereceği rapora göre belirlenir.
+• Üründeki arıza/kusur, “kullanıcı hatası” (düşürme, sıvı teması, vb.) olarak tespit edilirse, herhangi bir işlem uygulanmadan geri gönderilir.
+• Ürün kaynaklı arıza/kusurlarda üretici firma / yetkili servis kararına göre aşağıdaki 3 alternatiften biri uygulanır.
+Onarım
+Değişim
+Ücret İadesi
+Kullanıcı hatası
+İPUCU:
+Arızalı ürünle birlikte orijinal kutusu, aksesuarları, ürüne ait tüm parçalarını göndermeyi unutmayın.
+
+SORU: Aldığım ürünlerin fiyatlarına kdv dahil midir?
+CEVAP: trendyol üzerinden satılan her ürünün satış fiyatına KDV dahildir.
+
+SORU: Kredi kartı puanlarımla sipariş verebilir miyim?
+CEVAP: • trendyol alışverişlerinizde kredi kartı puanları kullanılamamaktadır.
+
+SORU: Siparişimi müşteri temsilcisi aracılığıyla vermek istiyorum.
+CEVAP: • Bilgi güvenliğiniz için siparişinizi sadece siz tamamlayabilirsiniz.
+
+SORU: Siparişim Hasarlı Ulaştı
+CEVAP: Siparişinizi her zaman kargo görevlisinin yanında kontrol edin.
+• Kargo paketinde veya üründe hasar varsa, paket adedi yanlışsa:
+- Kargo teslim fişini imzaladıktan sonra kargo görevlisine “Durum Tespit Tutanağı” tutturun.
+- İçerik ve adet kontrolü yaparak kargoyu teslim almama kararı vermeniz halinde sipariş ekranından kolay iade seçeneği ile iade kodu alın.
+- Ürünü/kutuyu bu tutanak ve fatura ile birlikte kargo görevlisine teslim edip trendyol’a geri gönderin.
+• Ürünü teslim aldıktan sonra yetkili servis tarafından kurulumu gereken buzdolabı, çamaşır makinesi, televizyon gibi elektronik kategorisi siparişleriniz için;
+- Paket yetkili servis bilgisi olmadan açılırsa ürün iade kapsamı dışında kalır.
+- Yetkili servis kurulumu esnasında sorun tespit edilirse yetkili servis raporu ile ürünü iade edilebilirsin.
+İPUCU:
+Teknik servis kurulumu gerektiren ürünlerin kutularında bu bilgi yer alır.
+Kullanım sonrası arıza/hasar durumu yaşadığın ürünün ile ilgili yaşadığın sorunu satıcıya iletebilir ve tedarik edilmesini talep edebilirsin. Trendyol Asistan'dan talebini hızlıca iletmek için tıkla.
+
+=== KATEGORİ: trendyol.com Hakkında ===
+Kaynak: https://www.trendyol.com/yardim/trendyol-hakkinda
+
+SORU: Trendyol Nedir?
+CEVAP: • trendyol seçkin markaları, üyelerine özel fiyatlarla sunarak, ayrıcalıklı alışveriş deneyimi yaşatan özel bir alışveriş sitesidir.
+• trendyol'a üye olmak tamamen ücretsizdir.
+• trendyol üzerinden satılan tüm ürünler, o markaya ait ürün kataloğunda yer alan orijinal ürünlerdir.
+• trendyol’da en yüksek güvenlik sistemi olan yeşil bar uygulaması bulunmaktadır, 128 bit şifreleme ile iletilen bilgilerin güvenliğini sağlayan SSL Sertifikası kullanılır.
+
+SORU: Sitenizden alışveriş yapmak güvenli mi?
+CEVAP: Evet. Tamamen güvendesiniz.
+• trendyol’da en yüksek güvenlik sistemi olan yeşil bar uygulaması bulunmaktadır, 128 bit şifreleme ile iletilen bilgilerin güvenliğini sağlayan SSL Sertifikası kullanılır.
+• trendyol'da alışveriş yapılırken kullanılan kart bilgileri sizin onayınız olmaz ise kaydedilmez ve kesinlikle üçüncü kişiler tarafından görülemez.
+
+SORU: Satılan ürünler orijinal mi?
+CEVAP: • Trendyol’da yer alan tüm satıcılar platform kurallarımız çerçevesinde faaliyetlerine devam edebilmektedir. Sertifikalar ürün grubuna ve markaların kendi prosedürlerine göre değişiklik gösterebilir. Bazı markalar kutu içi sertifika sunarken, bazıları orijinallik takibini resmi fatura ve ürün üzerindeki kodlar üzerinden sağlayabilir.
+• Herhangi bir orijinallik şüpheli ürünün satışta olması şikayetinde inceleme başlatılır ve gerekli aksiyonlar alınır.
+• Detaylı bilgi talep etmeniz halinde aşağıdaki iletişim kanallarından bizimle irtibata geçebilirsiniz. “Hesabım” bölümünde “Yardım” sekmesinde yer alan “Trendyol Asistan” butonu ile bize ulaşabilirsiniz.
+
+SORU: Fiziki mağazanız var mı?
+CEVAP: • Tüm ürünlerimize www.trendyol.com , İOS ve Android uygulamalarımız üzerinden ulaşabilirsiniz.
+
+SORU: Gizlilik politikanız nedir?
+CEVAP: • Gizlilik politikamıza linkten ulaşabilirsiniz.
+
+SORU: 6698 sayılı Kişisel Verilerin Korunması Kanunu hakkında Aydınlatma Metni'ne nereden ulaşabilirim?
+CEVAP: • 6698 sayılı Kişisel Verilerin Korunması Kanunu hakkında Aydınlatma Metni'mize bu linkten ulaşabilirsiniz.
+
+SORU: Tedarikçi firma bilgilerine nasıl ulaşabilirim?
+CEVAP: • Prosedür gereği tedarikçi firmalarımızın bilgilerini paylaşamıyoruz.
+
+=== KATEGORİ: Hesabım ===
+Kaynak: https://www.trendyol.com/yardim/hesabim
+
+SORU: Şifremi nasıl değiştirebilirim?
+CEVAP: • Şifrenizi değiştirmek için siteye giriş yaptıktan sonra, “Hesabım” bölümündeki “Kullanıcı Bilgilerim“ sekmesini kullanarak yeni şifre oluşturabilirsiniz..
+
+SORU: E-posta adresimi nasıl değiştirebilirim?
+CEVAP: E-posta adresinizi değiştirmek için siteye giriş yaptıktan sonra “Hesabım” bölümündeki “Kullanıcı Bilgilerim“ sekmesini kullanarak e-posta adresinizi güncelleyebilirsiniz.
+
+=== KATEGORİ: Ürün & Alışveriş ===
+Kaynak: https://www.trendyol.com/yardim/urun-ve-alisveris
+
+SORU: Trendyol’da bazı ürünlerin görselleri üzerinde yer alan “2025'ten Düşük Fiyat” etiketi ne anlama gelmektedir?
+CEVAP: “2025'ten Düşük Fiyat” ürün etiketi, Trendyol’da satışa sunulan bir ürünün güncel satış fiyatının, aynı ürünün 2025 yılı içerisinde Trendyol’da herhangi bir satıcı tarafından satışının gerçekleştirildiği son fiyattan daha düşük olduğunu gösterir.
+Fiyat karşılaştırmasında kupon, indirim kodu ve benzeri kişiye veya siparişe özel ek avantajlar dikkate alınmaz. Bu etiketin kullanılabilmesi için ürünün 2025 yılı içerisinde ilgili karşılaştırma fiyatı üzerinden en az bir kez satılmış olması gerekir.
+
+SORU: Ürün değerlendirmesi nedir?
+CEVAP: Trendyol'da kullanıcılarımız ürünlerle ilgili görüşlerini ve deneyimlerini diğer kullanıcıların da faydalanabilmesi için paylaşabilirler. Ürünü satın alan üyelerin yaptığı yorumların yanında Ürünü satın aldı ifadesi bulunur. Kullanıcıların yaptıkları yorumları ve ürünlerin ortalama puanlarını ürün detay sayfasında bulunan Ürün Değerlendirmeleri alanından görebilirsiniz.
+Dilerseniz Hesabım>Siparişlerim>Detaylar sayfasından ya da ürün detay sayfasındaki Ürünü Değerlendir butonuna tıklayarak ürünleri puanlayabilir ve yorumlarınızı diğer üyelerimizle paylaşabilirsiniz. Yaptığınız yorumlarda adınızın görünmesini istemezseniz, yorum yazdığınız sayfada Yorumlarda adımın görünmesine izin veriyorum kutucuğundaki işareti kaldırabilirsiniz. Yorum ve puanlarınızı düzenlemek isterseniz Siparişlerim sayfasındaki Yorumu Düzenle butonuna tıklayarak düzenleme yapabilirsiniz.
+
+SORU: Ürün değerlendirmelerime nasıl ulaşabilirim?
+CEVAP: Hesabım>Değerlendirmelerim sayfasından geçmişte yaptığınız ürün yorumlarına ulaşabilirsiniz ve dilerseniz sağ köşesinde kalem sembolüne tıklayıp düzenleyebilirsiniz. Dilerseniz yine aynı sayfadan satın almış olduğunuz diğer ürünler için yorumunuzu paylaşabilirsiniz. Değerlendirmelerim sayfasında sadece satın aldığınız ürünlere yaptığınız geçmiş yorumları görüntüleyebilirsiniz.
+
+SORU: Favorilerim sayfasında aradığım ürünleri nasıl bulabilirim?
+CEVAP: Mobil uygulamada Favorilerim sayfasının üst köşedesindeki filtre simgesine tıklayarak ürünlerinizi kategori ve markasına göre filtreleyebilirsiniz. Yine üst köşede bulunan arama alanından ilgili kelimelerle arama yapabilirsiniz.
+Dilerseniz favorilediğiniz ürünlerin yanındaki detay simgesine tıklayarak ürünleri listenizden silebilir ya da benzer ürünleri listeleyebilirsiniz.
+
+SORU: Stoğu tükenen ürünler tekrar satışta olduğunda nasıl haberdar olurum?
+CEVAP: • Mobil uygulamada Ürün detay sayfasında beden seçenekleri arasında tükenen bedene tıkladıktan sonra Gelince Haber Ver butonuna tıklamanız yeterlidir, ürün tekrar stoğa geldiğinde sizlere mobil uygulama bildirimi gönderilir.
+• Web sitemizden Ürün detay sayfasında beden seçenekleri arasında tükenen bedene tıkladıktan sonra Gelince Haber Ver butonuna tıklamanız yeterlidir, ürün tekrar stoğa geldiğinde sizlere e-posta gönderilir.
+
+SORU: Trendyol’daki bazı ürün görsellerinin üzerinde yer alan “Sponsorlu Ürün” etiketi nedir?
+CEVAP: Trendyol'da satıcılarımız daha çok göz önüne çıkartmak istedikleri ürünleri özel olarak “Reklam Yönetimi” panelinden seçebilmektedir.
+Bu ürünler özel olarak fiyatlandırılmış ve satıcılar tarafından seçilmiş ürünlerdir.
+İlgili ürünler satıcılar tarafından belirlenen bir bütçe karşılığında, belirlenen bir tarih aralığında “Sponsorlu Ürün” olarak özel bir etiketle belirtilerek müşterilere sunulmaktadır.
+Bu ürünlerin listeleme sayfalarında sıralanması belirlenmiş bütçe ile orantılı olarak yükseltilmektedir.
+
+SORU: Buybox nedir? Birden fazla satıcı aynı ürünü satıyorsa hangi satıcının ürünü listelenir?
+CEVAP: Bir ürün birden fazla satıcı tarafından satılabilir. Ürün liste ve detay sayfalarında tüketici memnuniyeti gözönüne alınarak fiyat avantajı, teslimat hızı, iade oranları ve genel hizmet kalitesine göre belirlenmiş puanı en yüksek satıcı görünür satıcı olur. Diğer satıcılar, ürün detay sayfasında alternatif olarak listelenirler.
+
+SORU: Ürün listeleme sayfalarındaki ürün sıralaması neye göre yapılmaktadır?
+CEVAP: • Trendyol’da satışta olan ürünler tüketici memnuniyeti gözönüne alınarak fiyat avantajı, teslimat hızı, iade oranları, ürünün değerlendirme ortalaması, satış adedi gibi birçok parametredeki başarılarına göre skorlanır. Trendyol müşterileri ürünlerin listelendiği bir sayfaya ulaştığında ürünler bu skorlara göre sıralanarak listelenir.
+• Sponsorlu ürünler reklam niteliğinde olup satıcıları tarafından öne çıkartılmaktadır. Satıcılar “Reklam Yönetimi” özelliğini kullanarak bazı ürünlerine reklam verebilmekte olup reklam verilmiş ürünlerin sıralanması belirlenmiş bütçe ile orantılı olarak yükseltilmektedir.
+
+SORU: Beyaz Eşya ve TV Teslimat ve Kurulum Bilgilerine nasıl ulaşabilirim?
+CEVAP: Beyaz Eşya ve TV kategorilerinden verilen siparişlerin kurulum süreci için markaların kendi müşteri hizmetleri destek vermektedir. Dikkat edilmesi gereken bilgiler için teslimat ve kurulum sayfasını ziyaret edebilirsiniz.
+Detaylı bilgiye ulaşmak için tıklayınız.
+
+SORU: Trendyolda arama sonucunda gelen ürünler nasıl sıralanır?
+CEVAP: Arama sayfalarında yer alan ürünler, ürünlerin sipariş, sepete eklenme, iptal/iade, yorum/fotoğraflı yorum ve değerlendirme adetlerine; değerlendirme puanlarına, tıklanma ve satışa dönüşme oranlarına, kategorilerine ve fiyatlarına bağlı olarak sıralanmaktadır.
+
+SORU: Mobilya alışverişiyle ilgili detaylı bilgiye ulaşmak istiyorum.
+CEVAP: Detaylı bilgiye ulaşmak için tıklayınız.
+
+SORU: Trendyol’da yer alan “Resmi Satıcı” rozeti ne anlama gelmektedir?
+CEVAP: “Resmi Satıcı” rozeti,
+Kendi markasına ait mağazası olan, yüksek marka bilinirliği olan, kurumsal bir internet sitesi veya doğrulanmış bir sosyal medya hesabının bulunan mağazalara verilen rozettir.
+
+SORU: Trendyol’da yer alan “Başarılı Satıcı” rozeti ne anlama gelmektedir?
+CEVAP: “Başarılı Satıcı” etiketi Trendyol’da performanslarıyla fark yaratan, yüksek oranda tüketici memnuniyeti sağlayan satıcılara verilir. Bir satıcı ancak her ay düzenli olarak yapılan hesaplamalar neticesinde, belirli başarı kriterlerini sağladığının tespit edilmesi halinde bu etiketi almaya hak kazanır.
+İlgili başarı kriterleri aşağıdaki gibidir:
+• Trendyol'da belirli bir süre boyunca satış yapıyor olmak,
+• Son 6 ayda ve son 6 ayın en az 4’ünde belirli bir oranın üzerinde satıcı puanına sahip olmak,
+• Son 6 ay boyunca her ay belirli sayıda sipariş gönderimi yapmak,
+• Tüketiciler tarafından beğenilen ürünler sunmak, ürün değerlendirme puan ortalamasını belirli bir puanın üzerinde tutmak,
+• Kusurlu, eksik, görselden farklı ve sair konularda müşteri şikayeti almamak ve satışa sunulan ürünler bakımından herhangi bir sahtecilik şüphesi taşımamak
+
+SORU: Trendyol’da bazı ürünlerde yer alan "Avantajlı Ürün” etiketleri ne anlama gelmektedir?
+CEVAP: Avantajlı Ürün etiketleri, fiyatları aşağı yönlü hareket eden ürünleri işaret etmektedir. Yıldız sayıları ürünlerin fiyat avantajlarıyla doğru orantılı olup etiketler ürün bazlı bir hesaplamayla kazanılır. Bir satıcı satışa sunduğu bir ürününde ilgili şartların tamamını sağlayarak etiketi kazanmışken farklı bir ürününde etiketi kazanmamış olabilir. Bu durumda etiket o satıcının yalnızca etiketi kazandığı ürününde görünecektir. Farklı kategorilerde satışa sunulan farklı markalara sahip ürünler için Avantajlı Ürün etiketlerinin kazanılacağı fiyatlar farklı hesaplamalarla belirlenmektedir.Yıldız gösterimi olmadan görünen "Avantajlı Ürün" etiketi, fiyatı aşağı yönlü hareket eden ürünleri işaretlemek amacıyla kullanılmaktadır. Bu gösterim test aşamasındadır.
+
+SORU: Ürün sayfalarında “Ürünün Kampanyaları“ başlığı altında yer alan indirimler nasıl uygulanmaktadır?
+CEVAP: - Bu indirimler sepetin ulaşması gereken tutara ve sepete eklenmesi gereken ürün adedine göre ayrışmaktadır.
+- Tüm şartların sağlanması halinde ürünlere sabit bir tutarda veya yüzdelik oranla hesaplanan bir indirim uygulanabilmektedir. Tutar şartı veya adet şartı bulunan farklı indirim tipleri için uygulama kuralları aşağıdaki şekildedir.
+- Tutar indirimi (sabit TL indirimi) yapılması halinde indirim aynı sipariş içerisinde maksimum 10 defa uygulanmaktadır. Örnek 1: "100 TL üzeri 20 TL" indirim, 1200 TL'lik bir sepette en fazla 10 defa uygulanır. Maksimum 200 TL indirimden yararlanılabilir. Örnek 2: "2 adet ve üzeri üründe 10 TL" indirim, 30 ürün bulunan bir sepette en fazla 10 defa uygulanır. Maksimum 100 TL indirimden yararlanılabilir.
+- Bir indirim aynı ürün için yalnızca bir defa uygulanabilir. Örnek 3: 100 TL üzeri 10 TL" kampanyası 1000 TL'lik bir ürüne yalnızca bir defa uygulanır. Bu üründe maksimum 10 TL indirimden yararlanılabilir.
+- Yüzdelik indirim yapılması halinde, indirim ilgili siparişte sepet tutarı üzerinden bir defa kullanılabilir. Örnek 4: "100 TL üzeri %10 indirim" 1200 TL'lik bir sepette %10 oranında ve bir kez uygulanır. Maksimum 120 TL indirimden yararlanılabilir.
+
+SORU: Trendyol’da bazı ürün görsellerinin üzerinde yer alan “iyi fiyat” etiketi ne anlama gelmektedir?
+CEVAP: İyi fiyat etiketi Trendyol’da satışı yapılan ürünün uygun bir fiyat seviyesinde olduğunu ifade eder. Bir ürünün iyi fiyat etiketini kazanmış olması belirli bir zaman aralığında piyasa ortalamasına göre görece uygun fiyat konumunda olduğunu belirtir.
+
+SORU: Trendyol’da bazı ürün görsellerinin üzerinde yer alan “En Çok Satan” etiketleri ne anlama gelmektedir? “En Çok Satanlar” sıralaması hangi kriterlere göre yapılmaktadır?
+CEVAP: En çok satan ürünler, bulunduğu kategoride cinsiyet bazlı bir ayrım varsa bu ayrım da göz önünde bulundurularak, son 3 günlük satış adedi üzerinden yapılan inceleme sonucunda belirlenir. İncelemede ilk sırada gelen ürünlerde “En Çok Satan” etiketi gösterilir. “En Çok Satanlar” başlığıyla müşterilerimize gösterilen sıralamalar da aynı prensiple çalışmaktadır.
+Müşterilerimizin fatura adreslerini “Kurumsal” adresleri olarak seçmeleri durumunda ilgili satışlar kurumsal satış olarak değerlendirilmekte olup bahse konu satışlar, “En Çok Satan” etiketi ve “En Çok Satanlar” sıralamasına ilişkin hesaplamalara dahil edilmemektedir.
+
+=== KATEGORİ: İşlem Rehberi ===
+Kaynak: https://www.trendyol.com/yardim/islem-rehberi
+
+SORU: Nasıl Üye olurum?
+CEVAP: Sayfanın sağ üstünden yer alan Giriş Yap>Üye Ol alanından kullandığınız aktif bir e-posta adresi girerek oluşturacağınız şifre ile üyeliğinizi tamamlayabilirsiniz.
+
+SORU: Üye olurken nelere dikkat etmeliyim?
+CEVAP: Üye olurken kullanacağız e-postanızın doğruluğundan emin olmalı, aktif kullandığınız bir adres ile üyeliğinizi tamamlamalısınız. Size ve siparişinize özel tüm bilgilendirmeleri bu adres üzerinden paylaşacağız.
+Şifrenizin; 7-64 karakter arasında olmasına, en az 1 harf ve 1 rakam içermesine dikkat etmelisiniz.
+
+SORU: Üye olmadan sipariş verebilir miyim?
+CEVAP: Üye olarak veya olmadan sipariş verebilirsiniz.
+Üye olmadan sipariş verebilmek için şu adımları izlemeniz yeterli:.
+Satın almak istediğiniz ürünü 'Sepete Ekle' butonuna tıklayarak sepetinize ekledikten sonra Sepetim alanında ekrana çıkan Sepetimi Onayla seçeneğini seçilir.
+Akabinde "Trendyol Hesabınız Yok Mu?" sorusuna "Üye Olmadan Devam Et" seçeneğini seçerek üye olmadan siparişinizi tamamlayabilirsiniz.
+
+SORU: Nasıl sipariş verebilirim?
+CEVAP: Sipariş verebilmek için şu adımları izlemeniz yeterli:
+Ürün sayfalarından satın almak istediğiniz ürünleri 'Sepete Ekle' butonuna tıklayarak sepetinize ekleyebilirsiniz.
+Ödeme ekranından kayıtlı adreslerinizden birini seçebilir, veya yeni bir adres bilgisi ekleyebilirsiniz.
+Aynı ekrana kart bilgilerinizi girip, taksit yapmak isterseniz taksit seçeneklerinden birini seçerek ödeme işleminizi tamamlayabilirsiniz. Akabinde "Ön Bilgilendirme Koşulları'nı ve Mesafeli Satış Sözleşmesi'ni okudum, onaylıyorum." seçeneğini tiklemeniz sonrasında "Ödeme Yap" butonuna tıklayarak siparişinizi tamamlayabilirsiniz.
+Ödeme işlemenizi tamamlamanız akabinde ekranda "Siparişiniz Alındı" ifadesi görünecektir.
+
+SORU: Ödememi nasıl yaparım?
+CEVAP: Ödemeyi kredi kartı veya banka kartı gerçekleştirebilirsiniz. Kart bilgilerinizi girdikten sonra eğer taksit yapılabilen ürünlerse taksit seçeneklerinden birini seçip alışverişinizi tamamlayabilirsiniz.
+Kapıda ödeme ve havale yoluyla ödeme seçenekleri bulunmamaktadır.
+
+SORU: Teslimat adresimi nasıl kayıt ederim?
+CEVAP: Hesabım seçeneğine tıklandıktan sonra çıkan sayfada yer alan > Hesabım & Yardım > Adres bilgilerim sayfasında yer alan 'Adres Ekle' butona tıklayararak teslimat adresi tanımlayabilir veya bu mevcutta olan adreslerinizi değiştirebilirsiniz.
+
+SORU: Siparişim ne zaman gelir?
+CEVAP: • Satın aldığınız ürünler Hesabım->Tüm Siparişlerim->Sipariş Detay sayfasında belirtilen teslimat tarih aralığında teslim edilir.
+• Üründe "Hızlı Teslimat" etiketi bulunuyorsa siparişiniz en geç bir sonraki iş günü kargoya verilir. "Bugün Kargoda" etiketi bulunuyorsa siparişiniz aynı gün içerisinde kargoya verilir.
+• Sipariş dağıtıma çıktığında kargo firması tarafından SMS ile bilgilendirilirsiniz.
+• Kargoya verildikten sonra siparişinizin kargo aşamalarını Hesabım->Tüm Siparişlerim->Sipariş Detay sayfasında bulunan "Kargom Nerede?" linkinden takip edebilirsiniz.
+
+SORU: Şifremi unuttum, nasıl giriş yapabilirim?
+CEVAP: Şifrenizi unuttuysanız eğer, şifre sıfırlama işlemi yaparak hesabınıza giriş yapabilirsiniz.
+Bunun için takip edeceğiniz adımlar;
+'Üye Girişi' sayfasından 'Şifremi unuttum' yazısına tıklayın. Üyeliğinize ait e-posta adresinizi girerek 'Gönder' dediğinizde ilgili e-posta adresinize bir link gelecek.
+Gelen linke tıklayarak yeni şifre oluşturma işleminizi yapabilirsiniz.
+Eğer link size ulaşmadı ise spam klasörünüzü kontrol edin.
+Ayrıca dilediğiniz zaman 'Hesabım>Kullanıcı Bilgilerim>Şifre Güncelleme' kısmından şifre değişiklik işleminizi yapabilirsiniz.
+
+SORU: Siparişimi vermeden önce içerikte değişiklik yapabilir miyim?
+CEVAP: Siparişini tamamlamadan önce sepetinizde yer alan ürünler ya da ödeme yöntemi gibi değişiklik işlemlerinizi yapabilirsiniz.
+Sepetinizde yer alan ürünü değiştirmek için ürünün sağ tarafında yer alan çöp kutusu işaretine tıkladığınızda ürünü çıkartabilirsiniz. Mobil uygulamada ise dilerseniz 'Sil ve Favorilere Ekle' diyerek ürünü favorilerinize ekleyebilirsiniz. Böylelikle daha sonra ürünü almak istediğinizde 'Favorilerim' alanından ürüne kolayca ulaşabilirsiniz.
+Üründen birden fazla satın almak isterseniz adet alanından istediğiniz miktarı seçebilirsiniz.
+Ödeme bilgilerinizi değiştirmek isterseniz ödeme yapacağınız kart bilgilerini girerek, dileğiniz ödeme seçeneğini kullanabilirsiniz.
+
+SORU: Siparişimin teslimat adresini ve alıcı adını değiştirebilir miyim?
+CEVAP: Ana sayfada yer alan 'Hesabım' bölümünde bulunan 'Tüm Siparişlerim' sekmesinden siparişinizin durumunu kontrol edin.
+Eğer siparişiniz 'Siparişiniz Alındı' ya da 'Siparişiniz Hazırlıyor' statüsünde ise Hesabım>Tüm Siparişlerim>Sipariş Detayı>Teslimat Adresimi Güncelle alanından yapabilirsiniz. Ya da 'Hesabım' sekmesinde yer alan 'Trendyol Asistan'a Sor' butonundan bize ulaşarak talebinizi iletebilirsiniz.
+Eğer siparişiniz 'Kargoya Verildi' statüsündeyse alıcı ve/veya adres değişikliğini ancak kargo firmaları yapabilir. Değişiklik talebinizi 'Hesabım' sekmesinde yer alan 'Trendyol Asistan'a sor' butonunda bize ulaşarak iletebilirsiniz.
+
+SORU: Siparişimi nasıl iptal edebilirim?
+CEVAP: Yanlış ürün sipariş ettiyseniz veya fikrinizi değiştirdiyseniz ürünlerinizin kargo hazırlıkları başlamadan önce aşağıdaki şekilde kolayca iptal edebilirsiniz.
+“Hesabım>Tüm siparişlerim>Detaylar>Ürün altından siparişimi iptal et” adımlarını takip ederek.
+“Hesabım” bölümünde yer alan “Yardım” adımından “Canlı Yardıma Bağlan” a tıkladığınızda açılan sayfada “İptal ve İade” yi seçerek.
+Ürünleriniz kargolanmak üzere hazırlanmaya başlandıysa (faturanız kesildiyse) veya kargoya verildiyse iptal edilemez. Bu durumda ürünü teslim aldığınızda kullanmadan 15 gün içerisinde iade edebilirsiniz.
+İPUCU:
+Ücret iade işlemleri 2 iş günü içerisinde tamamlanır. İadeniz tamamlanıp bankanıza iadeniz yapıldığında email ile bilgilendirilirsiniz.
+
+SORU: Aldığım ürünleri nasıl iade edebilirim?
+CEVAP: - "Hesabım" > "Tüm Siparişlerim" sekmesine tıkladıktan sonra ilgili ürünün karşısındaki "İade Talebi" adımını takip edip iade edilecek ürün ve iade nedenini seçin. Mobil uygulamada "Hesabım" > "Tüm Siparişlerim" sekmesine tıkladıktan sonra ilgili ürününün karşısında bulunan "Detaylar" butonuna tıklayarak "İade Kargo Kodu Oluştur" adımını takip edip iade edilecek ürün ve iade nedenini seçin. Aynı üründen birden fazla satın aldıysanız iade edilecek ürün adedini de seçin.
+- İade etmek istediğiniz ürünlerin uygunluğuna göre size önerilen iade seçeneklerinden birini seçin.
+- Kargo seçiminizi yapın.
+- Ekranda çıkan iade kargo kodunu not alın. İade kargo kodunuza "Hesabım" > "Tüm Siparişlerim" sayfasından ve e-posta adresinize gönderilen bilgilendirme mesajından da ulaşabilirsiniz.
+- İade kodu aynı olan ürünleri faturasıyla beraber aynı pakete koyun ve paketin sağlam olduğundan emin olun. İade kodu farklı olan ürünler aynı kargoya verilse bile farklı paketler halinde verilmelidir.
+- Faturanız yoksa aşağıdaki bilgileri boş bir kağıda yazıp iade paketinin içine koyup iadenizi yapabilirsiniz. Ad Soyad: Sipariş No: İade Nedeni:
+- Seçtiğiniz iade yöntemine göre 7 gün içinde paketinizi kargo şubesine veya seçtiğiniz gel al noktasına teslim edin. Eğer adresten iade seçeneğini seçtiyseniz paketinizi randevu gününde adresinize gelecek görevliye teslim edin. 7 günü geçirdiğiniz durumda cayma hakkı süresi içerisindeyseniz yeniden iade kargo kodu almanız gerekir.
+
+SORU: Alışverişimle alakalı bir uyuşmazlık ve anlaşmazlık halinde nasıl bir çözüm yolu izlemeliyim?
+CEVAP: Trendyol.com ve tüketici arasında doğacak uyuşmazlıklarda, Ticaret Bakanlığı tarafından her yıl ilan edilen değere bağlı olarak Alıcının Mal veya Hizmeti satın aldığı ve ikametgahının bulunduğu yerdeki Tüketici Hakem Heyetleri ile Tüketici Mahkemeleri'ne başvuruda bulunulabilir.
+
+SORU: Satın alacağım/aldığım ürüne ilişkin sözleşmeyi nereden bulabilirim, bu sözleşme ne kadar süre ile ve nerede tutulmaktadır?
+CEVAP: Alıcı ile Satıcı arasındaki Ön Bilgilendirme Formu ("Form") ile Mesafeli Satış Sözleşmesi ("Sözleşme") siparişin onaylanması aşamasından önce Alıcının dikkatine sunulmaktadır. İlgili Form ile Sözleşme Trendyol'un elektronik ortamdaki kayıtlarında 10 yıl süre ile saklanmaktadır. "Hesabım" > "Tüm Siparişlerim" > "Sipariş Detayı" seçildikten sonra "Mesafeli Satış Sözleşmesi & Ön Bilgilendirme Formu" seçeneğinden mobil uygulamada ise "Mesafeli Satış Sözleşmesi" seçeneği seçilerek Sözleşme'ye ulaşılabilecektir.
+
+SORU: Siparişimi vermeden önce bilgilerimi nasıl görebilirim ve/veya bu bilgilerde hata varsa bu hataları nasıl düzeltebilirim?
+CEVAP: Ürün sayfalarından satın almak istediğiniz ürünleri 'Sepete Ekle' butonuna tıklayarak sepetinize ekleyebilirsiniz. Sepetinize eklediğiniz ürünleri görmek için "Sepetim" sekmesini seçtikten sonra sepetinizde bulunan bu ürünlere ek olarak yeni ürün ekleyebilir ya da mevcuttaki ürünlerinizi sepetten çıkartabilirsiniz. Sepetinizde bulunan ürünleri satın almak istediğiniz takdirde "Sepeti Onayla" butonuna tıklayabilir akabinde güncel adres ve fatura bilginizi görebilir ve bu bilgileri aynı sayfadan değiştirebilirsiniz. Ödeme bilgilerine ilişkin bilgileri ise aynı sayfada yer alan "Ödeme Seçenekleri" sekmesinden veya Adres Bilgilerim sayfasından "Kaydet ve Devam Et" seçeneğini seçtikten sonra görebilir ödeme bilgilerinizi bu sayfada değiştirebilirsiniz.
+
+=== KATEGORİ: İletişim ===
+Kaynak: https://www.trendyol.com/yardim/iletisim
+
+SORU: Trendyol iletişim bilgilerine nasıl ulaşabilirim?
+CEVAP: Trendyol iletişim bilgileri aşağıda yer almaktadır:
+Adres: DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş.: Maslak Mahallesi, Saat Sokak (Spine Tower), No: 5, İç Kapı No: 19, Sarıyer/İstanbul
+Trendyol Müşteri Hizmetlerine 0 212 331 0 200 numaralı telefondan ulaşabilirsiniz.
+Tel: 0 212 331 0 200
+Fax: 0 212 332 18 93
+Kep Adresi: dsm@hs02.kep.tr
+Detaylı bilgiye ulaşmak için tıklayınız.
+
+=== KATEGORİ: Dolap nedir? Nasıl Kullanılır? ===
+Kaynak: https://www.trendyol.com/yardim/dolap-nedir-nasil-kullanilir
+
+SORU: Dolap Nedir?
+CEVAP: Dolap, Trendyol güvencesi ile ikinci el alışverişe imkan tanıyan Türkiye'nin lider ikinci el platformudur. Milyonlarca kullanıcı hiç kullanmadığı ya da artık ihtiyaç duymadığı ürünlerini bu platformda en uygun fiyatlardan satışa sunar.
+
+SORU: Neden Dolap'ı tercih etmeliyim?
+CEVAP: - Sevilen markaların ürünlerine sezon fiyatlarından çok daha uyguna sahip olabilirsiniz.
+- Alınmış fakat hiç kullanılmamış, etiketi üzerinde ürünlere ikinci bir şans verebilirsiniz.
+- Evinizi, yaşam alanınızı uygun fiyatlara baştan yaratabilirsiniz.
+- Bebeklerin, çocukların hızlı değişen ihtiyaçlarını karşılayacak alışverişi uygun fiyatlara yapabilirsiniz.
+- Markaların tüm sezon ürünlerine ulaşabilirsiniz.
+- Üstelik Türkiye'de olmayan markaların koleksiyonlarına da rahatlıkla ulaşabilirsiniz.
+
+SORU: Dolap'ta hangi ürünleri bulabilirim?
+CEVAP: Kadın & erkek giyim, dekorasyon, anne bebek, ev elektroniği, ayakkabı, çanta, aksesuar başta olmak üzere yüzlerce kategoride sahibinden milyonlarca ürün Dolap'ta satışta.
+
+SORU: Dolap uygulamasını neden yüklemeliyim?
+CEVAP: Aşağıdakilerden herhangi birini yapmak isterseniz, Dolap uygulamasını indirmeniz gerekir:
+•Ürün satışı yapmak
+•Satıcıya yorum yazmak
+•Teklif verip ürüne %30'a varan indirim ile sahip olmak
+•İade talebi oluşturmak
+•Ürünlerini beğendiğiniz Dolap satıcılarının dolaplarını takip etmek
+
+SORU: Dolap'tan nasıl alışveriş yaparım?
+CEVAP: •Trendyol mobil uygulamasında karşınıza çıkacak tüm 'İkinci El' ya da 'Sahibinden Al' ibaresi içeren alanlara tıklayarak, telefonunuzdan App Store ya da Play Store’dan Dolap platformuna ulaşabilirsiniz.
+•Aradığınız ürün seçeneklerine daha hızlı ulaşmak için kategori, marka, beden, fiyat ve renk filtrelerini kullanabilirsiniz.
+•Beğendiğiniz ürünleri favorilerinize ekleyerek ürünün fiyatı düştüğünde haberdar olabilir, üstelik dilediğiniz zaman geri dönüp ürünü sepetinize atabilirsiniz.
+•Satın alım işleminizi tamamladığınızda siparişiniz otomatik olarak Dolap satıcısına bildirilir ve ödemeniz havuzda bekletilir.
+•Siparişinizin durumunu 'Hesabım' sayfasındaki 'Dolap'tan Aldıklarım' sekmesinden takip edebilirsiniz.
+•Dolap satıcısı ürününüzü kargoya verir. Siparişinizin kargoya verilme tarihinden 3 iş günü sonra siparişiniz otomatik olarak onaylandı statüsüne geçer ve satıcıya ödemesi ulaşır.
+
+SORU: Dolap'ta satış yapabilir miyim?
+CEVAP: Siz de Play Store, App Store ya da AppGalery'den Dolap uygulamasını indirip hiç kullanmadığınız ya da artık ihtiyaç duymadığınız ürünleri hem Dolap hem de Trendyol uygulamasında satışa sunabilir, kazanca dönüştürebilirsiniz.
+
+SORU: Dolap’tan satın aldığım ürünü iade edebilir veya değişim yapabilir miyim?
+CEVAP: • Eğer ürün fotoğraflarda gösterildiği gibi değilse, belirtilmeyen bir hasarı varsa ya da satış sayfasındaki özellikleri ile uyuşmuyorsa Dolap uygulaması üzerinden iade talebi oluşturabilirsiniz.
+• İade talepleri ürün kargoya verildikten sonraki 3 iş günü içinde oluşturulabilir.
+• Play Store, App Store ya da AppGalery'den Dolap uygulamasını indirip Trendyol.com'a üye olduğunuz mail adresiyle giriş yapabilir, ardından sipariş detay sayfasından iade talebi oluşturabilirsiniz.
+• Ürünü beğenmediyseniz ya da bedeni olmadıysa ikinci el satışın tabiatı gereği iade mümkün değildir. Fakat iade etmek istediğiniz ürünü ve hatta kullanmadıklarınızı Dolap uygulamasını indirerek satışa sunabilirsiniz.
+
+SORU: Trendyol'da Hızlı Sat Nedir?
+CEVAP: Trendyol’dan aldığın ürünleri hızlı bir şekilde Dolap’ta satışa açabilir ve satabilirsin.
+Ürünleri satışa açmak için:
+•Trendyol ikinci el üzerinden ürün yükle butonu ile satabileceğiniz ürünler sekmesine girip Dolap’ta satışa çıkarabileceğin ürünleri görebilirsin.
+•Satmak istediğin ürünün üstünde bulunan seç butonuna basarak ilerleyen sayfalardan ürünün kullanım durumunu ve fiyatını belirleyip satışa koy butonuna basarak hızlı bir şekilde satışa açabilirsin.
+•Trendyol üyeliği ile dolap.com üyeliğine ait e-mail adresinin aynı olması durumunda satışa açılan ürünler dolap.com üzerinde dolabına otomatik olarak yansıyacak.
+•Hızlı sat ile satışa açtığın ürünlerine gelen yorum, teklif ve kargo gönderi işlemlerini Dolap uygulamasından gerçekleştirebilirsin.
+•Trendyol’dan satın aldığın tüm ürünler Dolap’ta satışa uygun olmayabilir, satabileceğin ürünler sekmesinde yalnızca Dolap’ta satışa uygun olan ürünler görünecektir.
+
+=== KATEGORİ: Kurumsal Fatura ===
+Kaynak: https://www.trendyol.com/yardim/kurumsal-fatura
+
+SORU: Trendyol'daki tüm satıcılardan kurumsal faturalı alışveriş yapabilir miyim?
+CEVAP: Şu an sınırlı sayıda satıcı Kurumsal Faturalı alışveriş imkanı sunabilmektedir.
+
+SORU: Kurumsal faturalı siparişimin teslimat adresini değiştirebilir miyim?
+CEVAP: Ana sayfada yer alan 'Hesabım'> 'Siparişlerim' sayfasından siparişinizin durumunu kontrol edin.
+- Siparişiniz 'Siparişiniz Alındı' ya da 'Siparişiniz Hazırlanıyor' statüsündeyse 'Sipariş Detay' > 'Sipariş Adresimi Güncelle' adımlarını takip ederek kayıtlı adreslerinizden birini seçebilir veya yeni adres ekleyebilirsiniz.
+- Siparişiniz “Kargoya Verildi” statüsündeyse alıcı ve/veya adres değişikliğini kargo firmaları da sadece belli bir süre içerisinde yapabilir. Değişiklik talebinizi iki şekilde iletebilirsiniz. Kargonun gönderildiği kargo firması ile irtibata geçerek. “Hesabım” bölümünde “Yardım“ sekmesinde yer alan “Canlı Yardıma Bağlan” butonunu kullanarak.
+
+SORU: Kurumsal faturalı siparişimin fatura adresini değiştirebilir miyim?
+CEVAP: Ana sayfada yer alan 'Hesabım' > 'Siparişlerim' sayfasından siparişinizin durumunu kontrol edin.
+- Siparişiniz 'Siparişiniz Alındı' ya da 'Siparişiniz Hazırlanıyor' statüsündeyse 'Hesabım' > 'Yardım' > 'Canlı Yardıma Bağlan' adımlarını izleyerek fatura adresi değişiklik talebinizi iletebilirsiniz
+- Siparişiniz 'Siparişiniz Hazırlanıyor' statüsündeyse kurumsal faturası düzenlendiği için fatura adresi değişikliği yapılamaz.
+- Seçeceğiniz yeni adresin kurumsal olması gereklidir.
+
+SORU: Kurumsal faturalı siparişimi nasıl iptal edebilirim?
+CEVAP: Yanlış ürün sipariş ettiyseniz veya fikrinizi değiştirdiyseniz ürünlerinizin kargo hazırlıkları başlamadan önce aşağıdaki adımları izleyerek kolayca iptal edebilirsiniz.
+- 'Siparişlerim' > 'Sipariş Detayı' > 'Sipariş İptal' adımlarını takip edin veya
+- 'Hesabım' bölümünde yer alan 'Yardım' adımından 'Canlı Yardıma Bağlan' a tıkladığınızda açılan sayfada 'İptal ve İade' yi seçin.
+Ürünleriniz kargolanmak üzere hazırlanmaya başlandıysa (faturanız kesildiyse) veya kargoya verildiyse iptal edilemez. Bu durumda ürünü teslim aldığınızda iade edebilirsiniz.
+
+SORU: Kurumsal fatura ile aldığım ürünleri nasıl iade edebilirim?
+CEVAP: - İade adımları: trendyol.com ve mobil uygulamalarda yer alan 'Hesabım' bölümünden 'Siparişlerim'e' gidin. 'Detaylar' butonuna basın ve siparişinizin detaylarını görüntüleyin. Kolay İade Talebi Oluştur' butonuna basın. İade edilecek ürün ve iade nedeni seçin. Aynı üründen birden fazla satın aldıysanız iade edilecek ürün adedini de seçmeniz gerekir. Kargo seçiminizi yapın. Ekranda çıkan iade kargo kodunu not alın. İade kargo kodunuza 'Siparişlerim' sayfasından ve üyelik mail adresinize gönderilen bilgilendirme mesajından da ulaşabilirsiniz. İade edeceğiniz ürünler için iade faturası düzenleyin. İade edilecek ürünler ile birlikte düzenlediğiniz iade faturasını tek bir pakete koyun. (Her bir teslimat için iade kodu ayrı ayrı alınmalı ve paketler ayrı ayrı hazırlanarak kargoya verilmelidir.) Paketi iade kargo koduyla birlikte seçtiğiniz kargoya 7 gün içinde teslim edin. Kodu vermeniz yeterlidir, ayrıca bir İade adresi belirtmeniz gerekmez. 7 günü geçirdiğiniz durumda yeniden iade kargo kodu almalısınız.
+- İade faturası iade paketi içerisinde yer almayan gönderiler satıcı tarafından reddedilebilir. E-fatura mükellefiysen dijital iade faturası düzenlemen yeterli.
+
+SORU: İade faturası düzenlerken nelere dikkat etmeliyim?
+CEVAP: - Kurumsal faturalı siparişinizde iade paketini kargoya vermeden önce iade faturası kesmeli ve paketinizin içerisine yerleştirmelisiniz.
+İade faturası düzenlerken;
+- 'xxx nolu siparişin/ faturanın iadesidir.' bilgisinin ve
+- Satıcıya ait aşağıda listelenen bilgilerin iade faturası içerisinde yer aldığından emin olmalısınız. Tedarikçi Firma Adı Tedarikçi Vergi Numarası Tedarikçi Vergi Dairesi
+İade faturası kesmek için gerekli satıcı bilgilerini 'Hesabım'> 'Siparişlerim' > 'Sipariş Detay' sayfasında bulabilirsiniz.
+
+=== KATEGORİ: Trendyol Sigorta ===
+Kaynak: https://www.trendyol.com/yardim/trendyol-sigorta
+
+SORU: Trendyol Sigorta nedir?
+CEVAP: Trendyol Sigorta alışveriş rahatlığında sigorta deneyimini, ihtiyaca özel ve yenilikçi sigorta ürünleriyle buluşturan dijital sigorta acentesidir.
+
+SORU: Trendyol Sigorta güvenilir mi?
+CEVAP: Trendyol Sigorta (DSM Turkey Sigorta Aracılık Hizmetleri A.Ş.) Türkiye Odalar ve Borsalar Birliği'ne kayıtlı bir tüzel kişi sigorta acentesidir. Yüksek finansal güvenilirliğe sahip, alanında öncü yerel ve global sigorta şirketleri ile iş ortaklıkları kurar. Poliçe sahibiyle sigorta şirketi arasındaki işlemleri teknolojiyle kolaylaştırarak aracılık hizmeti sağlar. Dijital iş modeli sayesinde kullanıcıların ihtiyaç duydukları anda erişebildiği, kesintisiz ve şeffaf sigorta süreçleri geliştirir.
+Bilgilerinizin gerçekten Trendyol Sigorta'ya gönderildiğini güvence altına almak için Trendyol Sigorta’da en yüksek güvenlik sistemi olan yeşil bar uygulaması bulunmaktadır, 128 bit şifreleme ile iletilen bilgilerin güvenliğini sağlayan SSL Sertifikası kullanılır.
+
+SORU: Trendyol Sigorta nasıl kullanılır?
+CEVAP: • Sigorta ürünlerimizi Trendyol uygulamasından kolayca satın alabilirsin:
+• Trendyol'dan bir ürün satın alırken ürün detay sayfasında Ek Hizmetler başlığı altında sigorta tekliflerimizi inceleyebilirsin. Sepetine sigortalamak istediğin ürünle birlikte sigortayı da ekleyip birlikte satın alabilirsin.
+• Poliçen, satın aldığın elektronik cihaz sana teslim edildikten sonra 24 saat içerisinde oluşturulacaktır.
+• Poliçen oluştuğunda Trendyol > Hesabım > Tüm Siparişlerim > Detaylar sekmesinden inceleyebilir, indirebilir, paylaşabilirsin.
+• Tüm soruların için ve sigortaladığın ürünün hasarlanması durumunda 0850 955 14 14 numaralı Trendyol Sigorta Müşteri Hizmetleri'ne ulaşabilirsin.
+
+SORU: Trendyol Sigorta ne işe yarar?
+CEVAP: Trendyol Sigorta, kullandığın ürünlerin başına bir şey gelirse doğabilecek masraflar ve finansal kayba oranla çok daha düşük bir prim ödeyerek bütçeni korumanı sağlar. Gündelik hayattaki risklere karşı sevdiğin ürünleri sigortalayabilir ve uzun yıllar kullanmak için güvence altına alabilirsin. Sigortaladığın ürün poliçe kapsamındaki bir risk nedeniyle hasarlanırsa, poliçe şartlarına bağlı olarak onarım, değişim ya da nakit tazminat ödemesi süreçlerine yetkili iş ortaklarıyla birlikte Trendyol Sigorta aracılık eder.
+
+SORU: Trendyol Sigorta ile hangi ürünlere sigorta yapılır?
+CEVAP: Trendyol'dan satın alınan küçük ev aletleri, beyaz eşya, oyun konsolu, kulaklık gibi tüm elektronik cihazlar ve Trendyol'dan satın alınmış olmasına gerek olmadan tüm akıllı cep telefonları Trendyol Sigorta ile sigortalanabilir. Sigorta ürünlerimizle ilgili detaylı bilgi için Ürünlerimiz sayfasını inceleyebilirsiniz.
+
+SORU: Trendyol Sigorta neleri kapsıyor?
+CEVAP: Trendyol Sigorta elektronik cihazların garanti süresini uzatan, cihazları sıvı dökülmesi, ekran kırılması vb. kullanıcı kazaları ile hırsızlık ve doğal afetler gibi bir çok riske karşı koruyan, ihtiyaca yönelik sigorta ürünleri sunar.
+
+SORU: Trendyol Sigorta neleri kapsamaz?
+CEVAP: Trendyol Sigorta'nın sunduğu sigorta teminatları kargo hasarları ve satıcı tarafından ürünün kusurlu teslim edilmesi durumlarını kapsamaz. Bu durumlar gerçekleştiğinde ana ürün siparişinle ilgili Trendyol Asistan ve Trendyol Müşteri Hizmetleri'nden destek alabilirsin.
+Tüm sigorta ürünlerimizde teminatın dışında kalan istisna durumları Ürünlerimiz sayfasında inceleyebilirsin.
+
+SORU: Poliçe primi / ücreti nasıl ödenir?
+CEVAP: Sigortalayacağın ürünle birlikte sigortanı da sepetine eklediysen poliçe primi sigortalanacak ana ürünün ödemesiyle birlikte alınır. Ana ürün için yapılan taksit uygulaması ilişkili sigorta ürünü için de geçerli olur.
+
+SORU: Poliçem nasıl teslim edilecek?
+CEVAP: Sigorta poliçen dijital olarak oluşturulup e-posta ve SMS yoluyla 24 saat içinde tarafına gönderilir.
+Poliçen oluştuğunda Trendyol > Hesabım > Tüm Siparişlerim > Detaylar sekmesinden inceleyebilir, indirebilir, paylaşabilirsin.
+
+SORU: Poliçeme nasıl ulaşabilirim?
+CEVAP: Poliçene 2 farklı şekilde ulaşabilirsin:
+- Hesabına kayıtlı e-posta adresin ve cep telefonuna iletilen e-posta ve SMS üzerindeki poliçe linki üzerinden
+- Trendyol Tüm Siparişlerim menüsünde sigortayla ilişkili ana ürün siparişine ait Detaylar sayfasından
+
+SORU: Trendyol Sigorta iletişim bilgilerine nasıl ulaşabilirim?
+CEVAP: Tüm soru ve taleplerin için 0850 955 14 14 numaralı Trendyol Sigorta Müşteri Hizmetleri'ni arayarak destek alabilirsin.
+Çalışma Saatlerimiz: Pazartesi-Cumartesi 09:00-18:00
+
+SORU: Şikayet ve görüşlerimi nasıl iletebilirim?
+CEVAP: Şikayetinle ilgili destek almak ve deneyimine dair görüşlerini paylaşmak için 0212 331 02 00 numaralı Trendyol Müşteri Hizmetleri'ni arayarak bize ulaşabilirsin. Süreçlerimizi geliştirirken kullanıcılarımızın geri bildirimleri doğrultusunda çalışıyoruz, katkın için teşekkür ederiz.
+Çalışma Saatlerimiz: Pazartesi-Cumartesi 09:00-18:00
+
+=== KATEGORİ: Ürün Geri Çağırmaları ve Ürün Güvenliği Bildirimleri ===
+Kaynak: https://www.trendyol.com/yardim/urun-geri-cagirmalari-ve-urun-guvenligi-bildirimleri
+
+SORU: Güvensiz Ürün Geri Çağırma Bildirimi - WEBER SPIRIT II E-210 Gazla Çalışan Barbekü
+CEVAP: WEBER SPIRIT II E-210 Gazla Çalışan Barbekü
+İlgili ürün hakkında 2016/426/AB yönetmeliğinin 11. Maddesi 3. Fıkrası EK 1.6.3 maddesi Cihaz ve ambalaj üzerindeki uyarılarda kullanılan gazın türü, gaz besleme basıncı, cihaz kategorisi ve kullanımla ilgili her türlü kısıtlamayı; özellikle cihazın arz edeceği tehlikeleri en aza indirgemek için sadece yeterli havalandırma olan yerlerde kurulması gerektiği açık olarak ifade edilmediği ve EK IV e aykırılık sebebiyle T.C. Sanayi ve Teknoloji Bakanlığının 15.08.2025 tarih ve 7174639 sayılı yazısı ile orta risk taşıyan uygunsuzluğa karar verilmiştir. 24.08.2025 tarihinde ILN02282593 bildirim numarasıyla İlan.gov.tr üzerinde ilan edilen güvensiz ürün bildirimi neticesinde geri çağırmaya alınan ürün Platform’dan kaldırılmıştır. Piyasa gözetim ve denetim otoriteleri tarafından güvensiz ilan edilen ürünlerin yeniden satışa sunulması ürün güvenliği ile ilgili mevzuat hükümlerine ve platform kurallarına aykırıdır.
+Ürünlerin geri çağrılmasına ilişkin detaylı bilgi için İlan.gov.tr üzerinde Güvensiz Ürün Arz Yasağı/Toplatma ve Bertaraf Kararları bölümünde ILN02282593 sayılı ilanı inceleyiniz.
+https://www.ilan.gov.tr/ilan/1855744/tebligat-ve-duyurular-kurumsal-tebligat-ve-duyurular-guvensiz-urun-arz-yasagi-toplatma-ve-bertaraf-karari
+
+SORU: HHS L-Karnitin ve Lepidyum İçeren Takviye Edici Gıda Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+A1 HHS L-Karnitin ve Lepidyum İçeren Gıda ürününün 11.2028 son kullanma tarihli serisinde Tarım ve Orman Bakanlığı tarafından ilaç etkin maddesi tespit edilmiştir. İlgili ürünler sağlık riski oluşturan ürünler altında ilan edildiği için, satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Okkas Gıda Kozmetik Üretim San. Tic. Ltd.
+Model: A1 HHS Sağlık Ürünleri
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Tarım ve Orman Bakanlığı
+
+SORU: Nestlé SMA Optipro 1, SMA Comfort 1 ve SMA AR bebek mamalarının toplatılan partileri
+CEVAP: Nestlé Türkiye tarafından https://www.nestlemomandme.com.tr/tr/sma-hakkinda-bilgilendirme web adresinde yaptığı resmi duyuruya istinaden; platformumuz üzerinden satışı yapılan SMA Optipro 1, SMA Comfort 1 ve SMA AR bebek mamalarının belirli parti numaralarına sahip serileri için, olası bir mikrobiyolojik risk (cereulide) ihtimaline karşı tedbir amaçlı gönüllü geri çağırma süreci başlatılmıştır.
+Lütfen hassasiyetiyle hareket ederek, ilgili web adresini ziyaret ederek elinizdeki ürünün geri çağrılma kapsamında olup olmadığını tespit ediniz.
+Yapmanız Gerekenler:
+1- Nestlé Türkiye’nin ilgili web adresini (https://www.nestlemomandme.com.tr/tr/sma-hakkinda-bilgilendirme) ziyaret ediniz.
+2- Türkiye’de geri çağrılan ürünlerin Parti Numaralarını (Lot No) içeren listesini inceleyiniz.
+3- Eğer ürününüz bu web adresinde belirtilen Parti Numaralarından (Lot No) biriyle eşleşiyorsa ürünü kullanmayı derhal durdurunuz.
+4- İlgili ürünün geri çağrılması süreciyle ilgili olarak Nestlé Türkiye’nin ilgili web adresinde yer alan talimatları takip ediniz.
+
+SORU: Geri Çağrılan Ürünler Nedir?
+CEVAP: Trendyol olarak, platformumuzda satılan tüm ürünlerin güvenliğine ve ilgili yasal düzenlemelere uygunluğuna özen gösteriyoruz. Bu doğrultuda, Piyasa Gözetimi ve Denetimi kurumları tarafından güvensiz olarak tespit edilen ürünlerle ilgili bilgileri şeffaflık ilkesi gereği bu sayfada düzenli olarak güncelleyeceğiz.
+Ayrıca, piyasa gözetimi ve ürün denetimi mevzuatlarına uyum sağlamayı ve platformumuzda satışa sunulan ürünlerin yürürlükteki güvenlik standartlarını eksiksiz olarak karşılaması gerekmektedir. Herhangi bir ürünün güvenlik riski oluşturması durumunda, ilgili mevzuatlara uygun olarak derhal gerekli önlemleri alarak müşterilerimizi destekliyoruz. Geri çağrılan bir ürüne sahipseniz, lütfen iade veya değişim işlemleriniz için en kısa sürede üretici, ithalatçı veya ürün sorumlusu ile iletişime geçmeniz gerekmektedir.
+Geri çağrılan ürünlere ilişkin detaylı bilgiler için Trendyol Asistan üzerinden de bizimle iletişim kurabilirsiniz.
+
+SORU: Reeder S19 Max Pro S Zoom Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+Reeder S19 Max Pro S Zoom Telefon ürünü Telsiz Ekipmanlar Yönetmeliği 5. Maddede Yer Alan Yükümlülükleri Taşımadığı için 02.05.2025 tarihinde Bilgi Teknolojileri ve İletişim Kurumu tarafından ilan edilen idari yaptırım kararı neticesinde kaldırılmıştır. Satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Reeder Teknoloji Ve Tic. A.Ş.
+Model: S19 Max Pro S Zoom
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Bilgi Teknolojileri Ve İletişim Kurumu
+
+SORU: Dijitsu DCT 90 Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+Dijitsu DCT 90 Telefon ürünü Telsiz Ekipmanlar Yönetmeliği 5. Maddede Yer Alan Yükümlülükleri Taşımadığı için 02.05.2025 tarihinde Bilgi Teknolojileri ve İletişim Kurumu tarafından ilan edilen idari yaptırım kararı neticesinde kaldırılmıştır. Satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Simtel İletişim A.Ş.
+Model: Dijitsu DCT 90
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Bilgi Teknolojileri Ve İletişim Kurumu
+
+SORU: Hiking X11 Model Tuşlu Telefon Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+Hiking X11 Model Tuşlu Telefon Telefon ürünü Telsiz Ekipmanlar Yönetmeliği 5. Maddede Yer Alan Yükümlülükleri Taşımadığı için 02.05.2025 tarihinde Bilgi Teknolojileri ve İletişim Kurumu tarafından ilan edilen idari yaptırım kararı neticesinde kaldırılmıştır. Satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Simtel İletişim A.Ş.
+Model: Hiking X11 Model Tuşlu Telefon
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Bilgi Teknolojileri Ve İletişim Kurumu
+
+SORU: Hiking X9 Model tuşlu Telefon Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+Hiking X9 Model Tuşlu Telefon Telefon ürünü Telsiz Ekipmanlar Yönetmeliği 5. Maddede Yer Alan Yükümlülükleri Taşımadığı için 02.05.2025 tarihinde Bilgi Teknolojileri ve İletişim Kurumu tarafından ilan edilen idari yaptırım kararı neticesinde kaldırılmıştır. Satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Simtel İletişim A.Ş.
+Model: Hiking X9 Model Tuşlu Telefon
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Bilgi Teknolojileri Ve İletişim Kurumu
+
+SORU: Mikrotem Klasik Yağ Çözücü Ürün Güvenliği Bildirimi
+CEVAP: Trendyol olarak, Piyasa Gözetim ve Denetim Kurumları tarafından güvensiz bulunan tüm ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz
+Mikrotem Klasik Yağ Çözücü ürün Maddelerin Ve Karışımların Sınıflandırılması, Etiketlenmesi Ve Ambalajlanması Hakkında Yönetmelik Madde 36/2/B Çocuk Emniyetli Kapatma Düzeneklerine Dair Kurallar Ve Madde 36/2/C Dokunsal Uyarılar Kısımlarına Aykırılık içerdiği için 23.04.2025 tarihinde TC. Ticaret Bakanlığı tarafından ilan edilen idari yaptırım kararı neticesinde kaldırılmıştır. Satın almış olduğunuz ürünlerin kullanımını derhal durdurmanızı öneririz. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz.
+Üretici: Mikrotem Kozmetik Temizlik Ve Ürün. Paz. Sanayi Ve Ticaret Limited Şirketi
+Üretici Adresi: Akdeniz Mah. Şehit Fethibey Cad. No:49 K:2 D:21 Konak / İzmir
+Model: Mikrotem Klasik Yağ Çözücü
+Alınan Önlem: Piyasaya Arzın Yasaklanması Ve Toplatma
+Bildirim Yapan Kurum: Ticaret Bakanlığı
+
+SORU: Doa Lavabo Açıcı Ürün Güvenliği Bildirimi
+CEVAP: Ürünleri titizlikle platformumuzdan kaldırıyor ve müşterilerimize yalnızca güvenilir ürünler sunmaya odaklanıyoruz.
+İlgili ürün Maddelerin Ve Karışımların Sınıflandırılması, Etiketlenmesi Ve Ambalajlanması Hakkında Yönetmelik Madde 36/2/B Çocuk Emniyetli Kapatma Düzeneklerine Dair Kurallar Kısımlarına Aykırılık sebebiyle 22.07.2025 tarihinde Ticaret Bakanlığı tarafından ilan edilen güvensiz ürün bildirimi neticesinde kaldırılmıştır. Piyasa gözetim ve denetim otoriteleri tarafından güvensiz ilan edilen ürünlerin yeniden satışa sunulması ürün güvenliği ile ilgili mevzuat hükümlerine ve platform kurallarına aykırıdır. Ürünlerin satışının durdurulmasına ve geri çağrılmasına ilişkin detaylı bilgi için Türkiye"de yerleşik üreticisi, ithalatçısı veya sorumlu kişisi ile irtibat kurabilirsiniz. İşbirliğiniz için teşekkür ederiz.
