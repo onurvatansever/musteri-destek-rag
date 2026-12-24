@@ -19,11 +19,19 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
   - **28 Aralık 2026 Pazartesi:** Son ders, sunumlar (proje başına sorular dahil **10 dakika**)
 
 ### Kesinleşen Proje Kararları
-- **Çalışma Şekli:** Tek kişi (`ad_soyad_proje.zip`)
-- **Çalışma Ortamı:** Google Colab **T4 GPU**
-- **Ücretsiz LLM:** Google AI Studio — **Gemini Flash** (`langchain-google-genai`, Colab Secrets anahtar adı: `GOOGLE_API_KEY`)
+- **Çalışma Şekli:** Tek kişi (`onur_vatansever_proje.zip`)
+- **Çalışma Ortamı:** Google Colab **T4 GPU** · Drive yolu: `/content/drive/MyDrive/musteri_destek_rag` (`belgeler/` ve `chroma_db/`)
+- **Ücretsiz LLM:** Google AI Studio — **`gemini-2.5-flash`** (`temperature=0`, `max_output_tokens=400`, `thinking_budget=0`, `max_retries=5`, `langchain-google-genai`, Colab Secrets: `GOOGLE_API_KEY`; toplu karne döngüsünde çağrılar arası `6.5` sn bekleme)
 - **Hedef Kurum:** Trendyol (ve kargo/teslimat tarafı için resmi Trendyol Express müşteri sayfaları)
 - **Belge Formatı:** Temiz, düzenli başlıklı **`.txt`** (`=== ... ===` ve `SORU:` / `CEVAP:` işaretçileriyle, %100 orijinal resmi Türkçe metin)
+- **Chunking Stratejisi (Belge Türüne Göre, Tek Chroma Koleksiyonu):**
+  - **SSS (Yardım SSS + Express SSS):** `chunk_size=1000`, `chunk_overlap=150`
+  - **Sözleşme & Kargo Politikaları:** `chunk_size=500`, `chunk_overlap=100`
+  - Yerel test toplamı: **318 chunk** (Üyelik: 93, Yardım SSS: 136, Express: 89)
+- **Karne:** 12 soru (her belgeden 3 + 3 belgede olmayan) · `icerir()` anahtar ifade puanlaması
+- **Reranking:** 12. hafta `📌` notu — ücretsiz cross-encoder **`BAAI/bge-reranker-v2-m3`** (T4 GPU, `k=8 + k=8 → top_n=3`)
+- **Arayüz:** 13. hafta **`sohbet_v2`** (`gr.ChatInterface`, `son=4` + `bagimsizlastir`, `\n\n📎 Kaynaklar: `, `metni_al()`)
+- **Sunum:** Gerçek karne çıktıları alındıktan sonra slayt metinleri ve konuşma notları hazırlanacak, görsel tasarımı kullanıcı PDF olarak dışa aktaracak
 - **Seçilen ve Doğrulanan Belgeler (`belgeler/` — Toplam 16.210 kelime ≈ 40,52 sayfa):**
   1. `belgeler/trendyol_uyelik_sozlesmesi.txt` — **3.968 kelime (~9,92 sayfa)** · 9 madde (`trendyol.com/uyelik_sozlesmesi`)
   2. `belgeler/trendyol_yardim_sss.txt` — **8.750 kelime (~21,88 sayfa)** · 13 kategori, 122 SSS (`trendyol.com/yardim`)
@@ -178,13 +186,10 @@ Doğrulanmış import yolları:
 
 - [x] Kurum / konu seçimi ve ücretsiz LLM sağlayıcısının belirlenmesi (Trendyol · Colab T4 GPU · Gemini Flash / Google AI Studio · tek kişi)
 - [x] En az 2 Türkçe belgenin toplanması ve boyut/kişisel veri/metin okunabilirliği doğrulaması (3 `.txt` belge, her biri ≥5 sayfa, toplam 16.210 kelime ≈ 40,52 sayfa)
-- [ ] Notebook kurulumu: belge okuma, kaynak etiketli chunking, kalıcı Chroma koleksiyonu
-- [ ] E5 embedding + ücretsiz LLM ile Temel RAG zinciri
-- [ ] En az 10 test soruluk karne (her belgeden ≥3, belgede olmayan ≥2; Hit@3, doğruluk, hata türü)
-- [ ] Hybrid Search, Query Rewriting, Reranking ve Tam Hat karşılaştırma tablosu + seçim gerekçesi
-- [ ] Gradio sohbet arayüzü (`kaynak_satiri`, `metni_al`, `gecmisi_yaz`, `bagimsizlastir`)
-- [ ] Notebook sonunda en az 10 cümlelik rapor hücresi (6 sorunun tamamı)
-- [ ] Kod hücrelerinde `#` yorum satırı ve API anahtarı sızıntısı kontrolü
-- [ ] Notebook'un baştan sona çalıştırılıp çıktılarının kaydedilmesi
-- [ ] En az 5 slaytlık sunum PDF'inin hazırlanması
-- [ ] `ad_soyad_proje.zip` paketlemesi ve Mergen'e yüklenmesi (25 Aralık Cuma 23:59'dan önce)
+- [x] Notebook iskeletinin hazırlanması (`musteri_destek_rag.ipynb`: 6 adım, 0 `#` yorum satırı, 0 API anahtarı sızıntısı)
+- [ ] Colab T4 GPU'da baştan sona çalıştırılması (Temel RAG, 12 soruluk karne ve 5 yöntem karşılaştırması)
+- [ ] Gerçek karne tablosuna göre nihai yöntemin seçilmesi ve rapor hücresindeki köşeli parantezli alanların doldurulması
+- [ ] Gradio `sohbet_v2` arayüzünün canlı test edilmesi (takip sorusu + belgede olmayan soru)
+- [ ] Çıktıları görünür `.ipynb` dosyasının kaydedilmesi (kodlarda `#` yorum satırı ve API anahtarı sızıntısı tekrar kontrol edilecek)
+- [ ] En az 5 slaytlık sunum PDF'inin hazırlanması (metinler + konuşma notları → görsel tasarım PDF)
+- [ ] `onur_vatansever_proje.zip` paketlemesi ve Mergen'e yüklenmesi (25 Aralık Cuma 23:59'dan önce)
