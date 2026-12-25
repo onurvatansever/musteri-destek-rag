@@ -21,7 +21,8 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
 ### Kesinleşen Proje Kararları
 - **Çalışma Şekli:** Tek kişi (`onur_vatansever_proje.zip`)
 - **Çalışma Ortamı:** Google Colab **T4 GPU** · Drive yolu: `/content/drive/MyDrive/musteri_destek_rag` (`belgeler/` ve `chroma_db/`)
-- **Ücretsiz LLM:** Google AI Studio — **`gemini-3.5-flash-lite`** (`temperature=0`, `max_output_tokens=400`, `max_retries=5`, `langchain-google-genai`, Colab Secrets: `GOOGLE_API_KEY`; toplu karne döngüsünde çağrılar arası `6.5` sn bekleme)
+- **Ücretsiz LLM:** Google AI Studio — **`gemini-3.5-flash-lite`** (`temperature=0`, `max_output_tokens=400`, `max_retries=5`, `langchain-google-genai`, Colab Secrets: `GOOGLE_API_KEY`; ücretsiz katman ~**15 RPM**, ~**500 RPD**, ~**250.000 TPM** → toplu karne döngüsünde çağrılar arası **`4.2` sn** bekleme; 5 yöntem toplam ~86 çağrı ≈ günlük kotanın ~%17'si)
+- **Notebook Yapısı:** Açıklayıcı Markdown hücreleri kaldırıldı; yalnızca **16 saf kod hücresi** (`0` `#` yorum satırı) + yönerge gereği sondaki **1 zorunlu rapor hücresi** yer alır
 - **Hedef Kurum:** Trendyol (ve kargo/teslimat tarafı için resmi Trendyol Express müşteri sayfaları)
 - **Belge Formatı:** Temiz, düzenli başlıklı **`.txt`** (`=== ... ===` ve `SORU:` / `CEVAP:` işaretçileriyle, %100 orijinal resmi Türkçe metin)
 - **Chunking Stratejisi (Belge Türüne Göre, Tek Chroma Koleksiyonu):**
