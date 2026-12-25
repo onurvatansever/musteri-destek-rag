@@ -21,8 +21,16 @@ Bu doküman; proje yönergesi ile 12. ve 13. hafta ders notlarındaki tüm zorun
 ### Kesinleşen Proje Kararları
 - **Çalışma Şekli:** Tek kişi (`onur_vatansever_proje.zip`)
 - **Çalışma Ortamı:** Google Colab **T4 GPU** · Drive yolu: `/content/drive/MyDrive/musteri_destek_rag` (`belgeler/` ve `chroma_db/`)
-- **Ücretsiz LLM:** Google AI Studio — **`gemini-3.5-flash-lite`** (`temperature=0`, `max_output_tokens=400`, `max_retries=5`, `langchain-google-genai`, Colab Secrets: `GOOGLE_API_KEY`; ücretsiz katman ~**15 RPM**, ~**500 RPD**, ~**250.000 TPM** → toplu karne döngüsünde çağrılar arası **`4.2` sn** bekleme; 5 yöntem toplam ~86 çağrı ≈ günlük kotanın ~%17'si)
+- **Ücretsiz LLM:** Google AI Studio — **`gemini-3.5-flash-lite`** (`temperature=0`, `max_output_tokens=200`, `max_retries=5`, `langchain-google-genai`, Colab Secrets: `GOOGLE_API_KEY`; ücretsiz katman ~**15 RPM**, ~**500 RPD**, ~**250.000 TPM** → toplu karne döngüsünde çağrılar arası **`4.2` sn** bekleme; 5 yöntem toplam ~86 çağrı ≈ günlük kotanın ~%17'si)
 - **Notebook Yapısı:** Açıklayıcı Markdown hücreleri kaldırıldı; yalnızca **16 saf kod hücresi** (`0` `#` yorum satırı) + yönerge gereği sondaki **1 zorunlu rapor hücresi** yer alır
+- **Kısa Cevap Kuralı:** `RAG_SISTEM` en fazla **1–2 kısa cümle**, gereksiz tekrar ve uzun açıklama yok (`max_output_tokens=200`)
+- **Nihai Karne Sonucu (12 kullanıcı sorusu, 306 chunk, `gemini-3.5-flash-lite`):**
+  - Temel RAG: `8/9 Hit@3`, `10/12` doğru
+  - Hybrid Search: `7/9 Hit@3`, `9/12` doğru
+  - **Query Rewriting (Seçilen — `SECILEN_AD = "query_rewriting"`):** **`9/9 Hit@3`, `12/12` doğru**
+  - Reranking (`BAAI/bge-reranker-v2-m3`): `9/9 Hit@3`, `10/12` doğru
+  - Tam Hat: `8/9 Hit@3`, `11/12` doğru
+  - Belge dışı 3 soru: 5 yöntemin tamamında **3/3 açık ret** (`Bu bilgi belgelerde yer almıyor.`)
 - **Hedef Kurum:** Trendyol (ve kargo/teslimat tarafı için resmi Trendyol Express müşteri sayfaları)
 - **Belge Formatı:** Temiz, düzenli başlıklı **`.txt`** (`=== ... ===` ve `SORU:` / `CEVAP:` işaretçileriyle, %100 orijinal resmi Türkçe metin)
 - **Chunking Stratejisi (Belge Türüne Göre, Tek Chroma Koleksiyonu):**
@@ -188,9 +196,9 @@ Doğrulanmış import yolları:
 - [x] Kurum / konu seçimi ve ücretsiz LLM sağlayıcısının belirlenmesi (Trendyol · Colab T4 GPU · Gemini Flash / Google AI Studio · tek kişi)
 - [x] En az 2 Türkçe belgenin toplanması ve boyut/kişisel veri/metin okunabilirliği doğrulaması (3 `.txt` belge, her biri ≥5 sayfa, toplam 16.210 kelime ≈ 40,52 sayfa)
 - [x] Notebook iskeletinin hazırlanması (`musteri_destek_rag.ipynb`: 6 adım, 0 `#` yorum satırı, 0 API anahtarı sızıntısı)
-- [ ] Colab T4 GPU'da baştan sona çalıştırılması (Temel RAG, 12 soruluk karne ve 5 yöntem karşılaştırması)
-- [ ] Gerçek karne tablosuna göre nihai yöntemin seçilmesi ve rapor hücresindeki köşeli parantezli alanların doldurulması
-- [ ] Gradio `sohbet_v2` arayüzünün canlı test edilmesi (takip sorusu + belgede olmayan soru)
-- [ ] Çıktıları görünür `.ipynb` dosyasının kaydedilmesi (kodlarda `#` yorum satırı ve API anahtarı sızıntısı tekrar kontrol edilecek)
-- [ ] En az 5 slaytlık sunum PDF'inin hazırlanması (metinler + konuşma notları → görsel tasarım PDF)
+- [x] Colab T4 GPU'da 5 yöntemin 12 kullanıcı sorusuyla çalıştırılması (`Query Rewriting: 9/9 Hit@3, 12/12 doğru`)
+- [x] Nihai yöntemin seçilmesi (`SECILEN_AD = "query_rewriting"`), kısa cevap ayarı ve rapor hücresinin gerçek sayılarla doldurulması
+- [x] Sunum slayt metinleri ve 6 dakikalık konuşma notlarının hazırlanması (`sunum/SUNUM_METINLERI.md`)
+- [ ] Güncel kısa cevaplı notebook'un Colab'da son kez çalıştırılıp çıktılı `.ipynb` olarak indirilmesi ve Gradio `sohbet_v2` canlı kontrolü
+- [ ] En az 5 slaytlık sunum PDF'inin hazırlanıp `sunum/` klasörüne eklenmesi
 - [ ] `onur_vatansever_proje.zip` paketlemesi ve Mergen'e yüklenmesi (25 Aralık Cuma 23:59'dan önce)
